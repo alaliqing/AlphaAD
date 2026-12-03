@@ -10,6 +10,7 @@ from scrape_arxiv import (
     ArXivFetchError,
     ArXivPaper,
     ArXivScraper,
+    HTML_MAX_PAGES,
     HTML_PAGE_SIZE,
     PAGES_URL,
     REPOSITORY_URL,
@@ -150,7 +151,7 @@ class GenerationTests(unittest.TestCase):
         </ol>
         """
 
-        papers, _ = self.scraper._parse_search_html(html, datetime(2026, 1, 1))
+        papers = self.scraper._parse_search_html(html, datetime(2026, 1, 1)).papers
 
         self.assertEqual(len(papers), 1)
         self.assertEqual(
@@ -209,6 +210,77 @@ class GenerationTests(unittest.TestCase):
         query = parse_qs(urlparse(fetch.call_args.args[0]).query)
         self.assertEqual(query["size"], [str(HTML_PAGE_SIZE)])
         self.assertEqual(HTML_PAGE_SIZE, 200)
+
+    @staticmethod
+    def search_page(rows):
+        return "<ol>" + "".join(
+            f'<li class="arxiv-result"><a href="/abs/{paper_id}">arXiv:{paper_id}</a>'
+            '<p class="title is-5 mathjax">Autonomous driving</p>'
+            f'<p class="is-size-7">{dates}</p></li>'
+            for paper_id, dates in rows
+        ) + "</ol>"
+
+    def test_html_query_continues_after_old_original_on_mixed_page(self):
+        recent = "Submitted 13 August, 2026;"
+        late_announcement = (
+            "Submitted 4 June, 2026; originally announced September 2026."
+        )
+        pages = []
+        for page in range(3):
+            rows = [(f"2608.{page * 200 + i + 1:05d}", recent)
+                    for i in range(200)]
+            if page == 2:
+                rows[123] = ("2609.01609", late_announcement)
+            pages.append(self.search_page(rows))
+        pages.extend([self.search_page([("2608.00601", recent)]), "<ol></ol>"])
+
+        with mock.patch("scrape_arxiv.datetime", wraps=datetime) as clock, \
+                mock.patch.object(self.scraper, "_fetch_with_retry",
+                                  side_effect=pages) as fetch, \
+                mock.patch("scrape_arxiv.time.sleep"):
+            clock.now.return_value = datetime(2026, 12, 2, 20, 23)
+            papers = self.scraper._query_arxiv_html("autonomous driving", days_back=180)
+
+        self.assertEqual(len(papers), 600)
+        self.assertNotIn("2609.01609", {item.arxiv_id for item in papers})
+        self.assertEqual(papers[-1].arxiv_id, "2608.00601")
+        self.assertEqual(
+            [parse_qs(urlparse(call.args[0]).query)["start"][0]
+             for call in fetch.call_args_list],
+            ["0", "200", "400", "600", "800"],
+        )
+
+    def test_html_query_continues_after_page_with_only_old_originals(self):
+        pages = [
+            self.search_page([("2609.01609", "Submitted 4 June, 2026;")]),
+            self.search_page([("2608.00601", "Submitted 13 August, 2026;")]),
+            "<ol></ol>",
+        ]
+        with mock.patch("scrape_arxiv.datetime", wraps=datetime) as clock, \
+                mock.patch.object(self.scraper, "_fetch_with_retry",
+                                  side_effect=pages), \
+                mock.patch("scrape_arxiv.time.sleep"):
+            clock.now.return_value = datetime(2026, 12, 2, 20, 23)
+            papers = self.scraper._query_arxiv_html("autonomous driving", days_back=180)
+
+        self.assertEqual([item.arxiv_id for item in papers], ["2608.00601"])
+
+    def test_html_query_still_respects_page_cap(self):
+        html = self.search_page([("2608.00601", "Submitted 13 August, 2026;")])
+        with mock.patch("scrape_arxiv.datetime", wraps=datetime) as clock, \
+                mock.patch.object(self.scraper, "_fetch_with_retry",
+                                  return_value=html) as fetch, \
+                mock.patch("scrape_arxiv.time.sleep"):
+            clock.now.return_value = datetime(2026, 12, 2, 20, 23)
+            self.scraper._query_arxiv_html("autonomous driving", days_back=180)
+
+        self.assertEqual(fetch.call_count, HTML_MAX_PAGES)
+
+    def test_html_query_rejects_nonempty_unparseable_page(self):
+        html = self.search_page([("2608.00601", "Date unavailable")])
+        with mock.patch.object(self.scraper, "_fetch_with_retry", return_value=html):
+            with self.assertRaisesRegex(ArXivFetchError, "none parsed"):
+                self.scraper._query_arxiv_html("autonomous driving", days_back=180)
 
     def test_html_pagination_failure_rejects_partial_results(self):
         submitted = (datetime.now() - timedelta(days=1)).strftime("%d %B, %Y")
