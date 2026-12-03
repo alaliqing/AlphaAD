@@ -9,9 +9,10 @@ import json
 import urllib.request
 import urllib.parse
 import xml.etree.ElementTree as ET
+from dataclasses import dataclass
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
-from typing import Any, Dict, List, Tuple
+from typing import Any, Dict, List, Optional, Tuple
 import time
 import re
 import random
@@ -437,6 +438,15 @@ class ArXivPaper:
         return ""
 
 
+@dataclass
+class HtmlSearchPage:
+    papers: List[ArXivPaper]
+    result_count: int
+    parsed_count: int
+    earliest: Optional[datetime]
+    latest: Optional[datetime]
+
+
 class ArXivScraper:
     """Scrapes papers from arXiv API."""
 
@@ -494,12 +504,10 @@ class ArXivScraper:
         print(f"Retained {len(self.papers)} in-scope papers")
 
     def _query_arxiv_html(self, keyword: str, days_back: int) -> List[ArXivPaper]:
-        """Query arxiv.org/search/ HTML endpoint, paginating until results
-        fall outside the date window or the page cap is reached.
+        """Filter each HTML page by original submission date.
 
-        Returns paper objects within the last `days_back` days. Stops early
-        when a page's oldest result is older than the cutoff (results are
-        sorted by submittedDate descending by default).
+        Search results may be ordered by announcement rather than by original
+        submission. An old result (or a page of old results) is not EOF.
         """
         cutoff = datetime.now() - timedelta(days=days_back)
         all_papers: List[ArXivPaper] = []
@@ -520,20 +528,29 @@ class ArXivScraper:
                     f"Incomplete HTML results for '{keyword}': page {page + 1} failed"
                 )
 
-            page_papers, oldest_date = self._parse_search_html(html_text, cutoff)
-            all_papers.extend(page_papers)
-
-            # Early break: page is non-empty but its oldest paper is already
-            # past the cutoff -> all remaining pages will be older.
-            if oldest_date is not None and oldest_date < cutoff:
+            result = self._parse_search_html(html_text, cutoff)
+            all_papers.extend(result.papers)
+            date_range = (
+                f"{result.earliest:%Y-%m-%d}..{result.latest:%Y-%m-%d}"
+                if result.earliest is not None else "none"
+            )
+            print(
+                f"  HTML {keyword!r} offset={start}: results={result.result_count}, "
+                f"parsed={result.parsed_count}, in_window={len(result.papers)}, "
+                f"original_dates={date_range}"
+            )
+            if not result.result_count:
+                print(f"  HTML {keyword!r}: stop=empty_result_page")
                 break
-
-            # If page yielded fewer than a full page of *parsed* results, end.
-            # (Trailing pages of search results often have <50 items.)
-            if not page_papers:
+            if not result.parsed_count:
+                raise ArXivFetchError(
+                    f"Incomplete HTML results for {keyword!r}: offset {start} "
+                    f"contained {result.result_count} results but none parsed"
+                )
+            if page + 1 == HTML_MAX_PAGES:
+                print(f"  HTML {keyword!r}: stop=page_cap ({HTML_MAX_PAGES})")
                 break
-
-            # Be polite between pages even though no rate limit observed.
+            # Keep requests spaced even when all rows on this page are old.
             time.sleep(random.uniform(1.5, 3.0))
 
         return all_papers
@@ -589,13 +606,8 @@ class ArXivScraper:
         parser.close()
         return parser.get_text()
 
-    def _parse_search_html(self, html: str, cutoff: datetime):
-        """Parse one search results page into ArXivPaper objects within cutoff.
-
-        Returns (papers_in_window, oldest_seen_date). oldest_seen_date is the
-        oldest paper date observed on this page regardless of window — used
-        by the caller to decide whether to stop pagination.
-        """
+    def _parse_search_html(self, html: str, cutoff: datetime) -> HtmlSearchPage:
+        """Parse search rows and track original-date bounds before filtering."""
         # Each result is a <li class="arxiv-result"> ... </li> block.
         blocks = re.findall(
             r'<li class="arxiv-result">(.*?)</li>\s*(?=<li class="arxiv-result">|</ol>)',
@@ -603,7 +615,8 @@ class ArXivScraper:
             re.DOTALL,
         )
         papers: List[ArXivPaper] = []
-        oldest_seen: datetime = None
+        earliest = latest = None
+        parsed_count = 0
 
         for block in blocks:
             # arXiv ID
@@ -664,8 +677,11 @@ class ArXivScraper:
             except ValueError:
                 continue
 
-            if oldest_seen is None or published_dt < oldest_seen:
-                oldest_seen = published_dt
+            parsed_count += 1
+            if earliest is None or published_dt < earliest:
+                earliest = published_dt
+            if latest is None or published_dt > latest:
+                latest = published_dt
 
             if published_dt < cutoff:
                 continue
@@ -682,7 +698,7 @@ class ArXivScraper:
                 )
             )
 
-        return papers, oldest_seen
+        return HtmlSearchPage(papers, len(blocks), parsed_count, earliest, latest)
 
     def _query_arxiv(self, keyword: str, days_back: int) -> List[ArXivPaper]:
         """Query arXiv API for a specific keyword with retry logic."""
