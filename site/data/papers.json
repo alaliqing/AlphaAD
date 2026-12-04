@@ -1,34 +1,34 @@
 {
   "meta": {
-    "generated_at": "2026-12-04T00:01:35Z",
+    "generated_at": "2026-12-04T13:29:15Z",
     "window_days": 180,
-    "total_papers": 1397,
+    "total_papers": 1414,
     "repository_url": "https://github.com/alaliqing/AlphaAD",
     "taxonomy_version": "2.0",
     "categories": [
       {
         "name": "Perception & Sensor Fusion",
         "slug": "perception-sensor-fusion",
-        "count": 218,
-        "latest_published": "2026-12-02"
+        "count": 220,
+        "latest_published": "2026-12-03"
       },
       {
         "name": "Prediction & World Models",
         "slug": "prediction-world-models",
-        "count": 119,
-        "latest_published": "2026-11-30"
+        "count": 122,
+        "latest_published": "2026-12-03"
       },
       {
         "name": "Planning & Decision-Making",
         "slug": "planning-decision-making",
-        "count": 89,
-        "latest_published": "2026-12-02"
+        "count": 90,
+        "latest_published": "2026-12-03"
       },
       {
         "name": "Control & Vehicle Dynamics",
         "slug": "control-vehicle-dynamics",
-        "count": 59,
-        "latest_published": "2026-11-30"
+        "count": 60,
+        "latest_published": "2026-12-03"
       },
       {
         "name": "Mapping & Localization",
@@ -39,14 +39,14 @@
       {
         "name": "End-to-End & VLA",
         "slug": "end-to-end-vla",
-        "count": 170,
-        "latest_published": "2026-12-02"
+        "count": 174,
+        "latest_published": "2026-12-03"
       },
       {
         "name": "Safety, Security & Verification",
         "slug": "safety-security-verification",
-        "count": 203,
-        "latest_published": "2026-12-01"
+        "count": 204,
+        "latest_published": "2026-12-03"
       },
       {
         "name": "Systems, Deployment & Connectivity",
@@ -63,8 +63,8 @@
       {
         "name": "Cross-cutting / Other",
         "slug": "cross-cutting-other",
-        "count": 311,
-        "latest_published": "2026-12-01"
+        "count": 316,
+        "latest_published": "2026-12-03"
       }
     ],
     "tags": [
@@ -76,12 +76,12 @@
       {
         "name": "Benchmark",
         "slug": "benchmark",
-        "count": 98
+        "count": 100
       },
       {
         "name": "Simulation",
         "slug": "simulation",
-        "count": 200
+        "count": 201
       },
       {
         "name": "Synthetic Data",
@@ -96,37 +96,37 @@
       {
         "name": "VLA",
         "slug": "vla",
-        "count": 94
+        "count": 95
       },
       {
         "name": "World Model",
         "slug": "world-model",
-        "count": 134
+        "count": 136
       },
       {
         "name": "Reinforcement Learning",
         "slug": "reinforcement-learning",
-        "count": 137
+        "count": 138
       },
       {
         "name": "Imitation Learning",
         "slug": "imitation-learning",
-        "count": 29
+        "count": 30
       },
       {
         "name": "Hardware / Real-Time",
         "slug": "hardware-real-time",
-        "count": 98
+        "count": 99
       },
       {
         "name": "Survey",
         "slug": "survey",
-        "count": 28
+        "count": 29
       },
       {
         "name": "Explainability",
         "slug": "explainability",
-        "count": 97
+        "count": 98
       },
       {
         "name": "Human Interaction",
@@ -135,12 +135,700 @@
       }
     ],
     "classification_confidence": {
-      "high": 489,
-      "medium": 375,
-      "low": 533
+      "high": 492,
+      "medium": 378,
+      "low": 544
     }
   },
   "papers": [
+    {
+      "id": "2612.06316",
+      "anchor": "paper-2612-06316",
+      "title": "LoopDrive: Compact End-to-End Autonomous Driving with Selectively Looped Transformers",
+      "authors": [
+        "Haodi Weng",
+        "Bohan Li",
+        "Tong Zhao",
+        "Dongcheng Luo",
+        "Zhenxin Diao",
+        "Xiwu Chen",
+        "Feiyang Tan",
+        "Hangning Zhou",
+        "Hao Zhao"
+      ],
+      "abstract": "End-to-end autonomous driving increasingly relies on Transformer architectures, yet their growing parameter count and inference cost remain major obstacles to real-time deployment. We investigate whether looped Transformers, which reuse a small set of blocks across computation steps, can reduce model size and inference cost without sacrificing driving performance. Taking a strong Transformer-based driving architecture as our testbed, we systematically introduce looping into its perception, trajectory generation, and trajectory scoring modules. We find that looping is effective for perception and trajectory generation, reducing model size and computation while retaining competitive driving performance. Surprisingly, the same strategy does not help the trajectory scorer and slightly lowers driving performance. This asymmetry may reflect the nature of the underlying computation: perception and trajectory generation iteratively refine representations, whereas scoring involves several different judgments that a single shared block may not serve equally well. We further find that directly adapting a pretrained vision backbone to a looped architecture yields worse driving performance than distilling it first. We therefore adopt a two-stage training strategy: first distilling pretrained DINOv2 features into the looped encoder, then adapting it to driving with lightweight LoRA parameters while keeping the distilled backbone frozen. Together, these findings lead to LoopDrive, a compact end-to-end driving architecture with selectively looped Transformers that achieves a better model-size-compute-performance trade-off. Beyond model compression, our study reveals that the benefit of looping depends on each module's computational role, providing a practical principle for designing compact autonomous driving models.",
+      "short_abstract": "End-to-end autonomous driving increasingly relies on Transformer architectures, yet their growing parameter count and inference cost remain major obstacles to real-time deployment. We investigate whether looped Transformers, which reuse a small set of blocks...",
+      "published": "2026-12-03",
+      "updated": "2026-12-03",
+      "category": "End-to-End & VLA",
+      "primary_category": "End-to-End & VLA",
+      "tags": [
+        "Hardware / Real-Time"
+      ],
+      "classification": {
+        "confidence": "high",
+        "score": 36,
+        "margin": 33,
+        "evidence": [
+          "title: end-to-end driving",
+          "abstract: end-to-end driving",
+          "title: end-to-end",
+          "abstract: end-to-end"
+        ]
+      },
+      "recency": "new",
+      "age_days": 1,
+      "arxiv_url": "https://arxiv.org/abs/2612.06316",
+      "pdf_url": "https://arxiv.org/pdf/2612.06316.pdf"
+    },
+    {
+      "id": "2612.06035",
+      "anchor": "paper-2612-06035",
+      "title": "A Hybrid Vision Framework for Autonomous Driving in the FIRA Urban Challenge",
+      "authors": [
+        "Walter Iran Amador Valenzuela",
+        "Bo Zhou",
+        "Meng Cheng Lau"
+      ],
+      "abstract": "Autonomous driving remains a challenging problem in mobile robotics due to the need for reliable perception, decision making, and control under limited computational resources. This paper presents a lightweight hybrid vision framework for autonomous driving in the FIRA Urban Challenge using the AGILEX LIMO platform. The proposed system combines classical computer vision techniques for lane and obstacle detection with a YOLOv8n-based traffic sign recognition module. A hierarchical finite state machine architecture coordinates line following, junction handling, traffic sign interpretation, and obstacle avoidance, while a proportional-derivative controller generates real-time steering commands. To evaluate the suitability of learning-based perception for embedded robotic platforms, a comparative study between AprilTag and YOLO-based traffic sign recognition was conducted. Experimental results demonstrate that although AprilTags provide superior geometric accuracy, the YOLO-based approach offers greater robustness under partial occlusion, varying illumination conditions, and non-ideal viewing angles. Operating entirely on onboard CPU resources using only the RGB stream from an RGB-D camera, the proposed framework achieved an average processing rate of 14.5 FPS while successfully performing autonomous navigation tasks in FIRA-style environments. The results demonstrate that combining lightweight deep learning with classical vision methods provides an effective solution for embedded autonomous driving applications.",
+      "short_abstract": "Autonomous driving remains a challenging problem in mobile robotics due to the need for reliable perception, decision making, and control under limited computational resources. This paper presents a lightweight hybrid vision framework for autonomous driving...",
+      "published": "2026-12-03",
+      "updated": "2026-12-03",
+      "category": "Perception & Sensor Fusion",
+      "primary_category": "Perception & Sensor Fusion",
+      "tags": [],
+      "classification": {
+        "confidence": "low",
+        "score": 8,
+        "margin": 1,
+        "evidence": [
+          "abstract: perception",
+          "abstract: camera",
+          "abstract: traffic sign recognition"
+        ]
+      },
+      "recency": "new",
+      "age_days": 1,
+      "arxiv_url": "https://arxiv.org/abs/2612.06035",
+      "pdf_url": "https://arxiv.org/pdf/2612.06035.pdf"
+    },
+    {
+      "id": "2612.06007",
+      "anchor": "paper-2612-06007",
+      "title": "DriveZip: Geometry- and Semantics-Guided Visual Token Compression for Driving Vision-Language-Action Models",
+      "authors": [
+        "Lin Sha",
+        "Qinghai Miao",
+        "Min Huang",
+        "Wei Ji",
+        "Chaoyang Zhao",
+        "Haiyun Guo",
+        "Jinqiao Wang"
+      ],
+      "abstract": "High-resolution images and multi-view, multi-frame observations impose substantial inference costs on vision-language-action models for autonomous driving. Reducing these costs through visual token compression requires preserving planning-relevant information about traffic participants and drivable space, which involves two coupled decisions: how to select representative tokens and how to assign and aggregate source patches around them. To address this challenge, we introduce DriveZip, a geometry- and semantics-guided compression framework that operates within the vision transformer to reduce computation in subsequent visual blocks and the language model. For representative selection, DriveZip combines predicted actor and road support with visual diversity to prioritize driving-relevant regions while maintaining visual coverage. To construct informative representations around the selected tokens, it complements image-plane proximity with predicted relative depth for patch grouping and learns aggregation weights under the trajectory planning objective. At 10% post-compression token retention, DriveZip achieves the lowest average collision rates among the evaluated compression methods on both nuScenes planners. On NAVSIM, it achieves a Predictive Driver Model Score of 87.55, exceeding the strongest compression baseline by 3.28 points and retaining 95.2% of the uncompressed planner's score. On the evaluated NeuroNCAP rollouts, DriveZip obtains mean and macro scores of 2.22 and 2.07, compared with 2.14 and 2.02 for the uncompressed planner. Alongside these planning results, DriveZip delivers end-to-end speedups of $1.32$--$1.64\\times$ across four inference configurations, including $1.40\\times$ under SGLang compared with $1.18\\times$ for the fastest compression baseline.",
+      "short_abstract": "High-resolution images and multi-view, multi-frame observations impose substantial inference costs on vision-language-action models for autonomous driving. Reducing these costs through visual token compression requires preserving planning-relevant information...",
+      "published": "2026-12-03",
+      "updated": "2026-12-03",
+      "category": "End-to-End & VLA",
+      "primary_category": "End-to-End & VLA",
+      "tags": [
+        "VLA"
+      ],
+      "classification": {
+        "confidence": "high",
+        "score": 27,
+        "margin": 19,
+        "evidence": [
+          "title: vision-language-action",
+          "abstract: vision-language-action",
+          "abstract: end-to-end"
+        ]
+      },
+      "recency": "new",
+      "age_days": 1,
+      "arxiv_url": "https://arxiv.org/abs/2612.06007",
+      "pdf_url": "https://arxiv.org/pdf/2612.06007.pdf"
+    },
+    {
+      "id": "2612.05634",
+      "anchor": "paper-2612-05634",
+      "title": "DriveSink: Visual Token Compression with Attention-Sink Compensation for Driving MLLMs",
+      "authors": [
+        "Qianlong Yang",
+        "Xiaozhen Qiao",
+        "Ziheng Jiao",
+        "Yanlun Peng",
+        "Qian Zhou",
+        "Hongyuan Zhang",
+        "Xianda Guo"
+      ],
+      "abstract": "Autonomous-driving MLLMs take long videos from multiple high-resolution cameras as visual input. These inputs are encoded into extensive visual-token sequences that substantially increase computational cost and inference latency. Existing methods reduce this overhead by retaining only highly ranked tokens and discarding the remainder. Yet the discarded tokens may collectively encode complementary scene context that remains valuable for driving-related reasoning. Motivated by this observation, we propose DriveSink, a visual token compression framework that separates token selection from information compensation. DriveSink first derives a unified relevance score from token utility and view-wise scene importance. Guided by this score, the compression branch retains diverse and task-relevant visual evidence, while the attention-sink branch summarizes the remaining information into the BOS attention sink. This independent design preserves broader scene information under aggressive token reduction. Experiments on four driving benchmarks show that DriveSink maintains robust performance with only 10\\%--25\\% of visual tokens and achieves up to a $3.19\\times$ prefill speedup with negligible additional overhead. The code is available at https://github.com/msls38/DriveSink",
+      "short_abstract": "Autonomous-driving MLLMs take long videos from multiple high-resolution cameras as visual input. These inputs are encoded into extensive visual-token sequences that substantially increase computational cost and inference latency. Existing methods reduce this...",
+      "published": "2026-12-03",
+      "updated": "2026-12-03",
+      "category": "Cross-cutting / Other",
+      "primary_category": "Cross-cutting / Other",
+      "tags": [
+        "Hardware / Real-Time"
+      ],
+      "classification": {
+        "confidence": "low",
+        "score": 2,
+        "margin": 0,
+        "evidence": [
+          "Perception & Sensor Fusion: abstract: camera",
+          "Safety, Security & Verification: abstract: robustness"
+        ]
+      },
+      "recency": "new",
+      "age_days": 1,
+      "arxiv_url": "https://arxiv.org/abs/2612.05634",
+      "pdf_url": "https://arxiv.org/pdf/2612.05634.pdf"
+    },
+    {
+      "id": "2612.05567",
+      "anchor": "paper-2612-05567",
+      "title": "Online Active Testing: Adaptive Importance Sampling for Unbiased Risk Estimation in Data Streams",
+      "authors": [
+        "Hugo Schmutz",
+        "Hachem Kadri",
+        "Thierry Arti{è}res"
+      ],
+      "abstract": "We address the problem of evaluating machine learning models under a limited labelling budget in streaming environments, where data arrive sequentially. This setting is particularly critical for embedded and continuously deployed systems, such as autonomous driving or computer-aided diagnosis, where models must reliably assess their own performance online. We focus on a constrained online setting, where labelling decisions must be made immediately, and data cannot be stored. We introduce an online active testing (OAT) framework based on an adaptive importance sampling estimator that provides unbiased risk estimation for both regression and classification tasks. While importance sampling has been extensively studied in pool-based settings, we establish novel theoretical ground for the fully online setting, including deviation bounds and consistency guarantees. We derive an optimal sampling strategy in order to minimise the estimator's variance, which is driven by the expected second moment of the loss. This strategy is expressed for common loss functions, including mean squared error, mean absolute error, 0-1 loss, and log-loss, and analysed from a statistical perspective. We empirically demonstrate the effectiveness of OAT on synthetic benchmarks, deep learning tasks, and a real-world application involving the evaluation of machine learning models for molecular simulations, where data are generated sequentially and labels require expensive quantum chemistry computations, showing improved efficiency and reliable performance estimation under limited labelling budgets. In particular, on the real-world task, OAT requires only $\\sim$35% of labels to match the accuracy of a na{ï}ve uniform baseline, compared to $\\sim$20% for an oracle method that has access to the labels.",
+      "short_abstract": "We address the problem of evaluating machine learning models under a limited labelling budget in streaming environments, where data arrive sequentially. This setting is particularly critical for embedded and continuously deployed systems, such as autonomous...",
+      "published": "2026-12-03",
+      "updated": "2026-12-03",
+      "category": "Safety, Security & Verification",
+      "primary_category": "Safety, Security & Verification",
+      "tags": [],
+      "classification": {
+        "confidence": "medium",
+        "score": 12,
+        "margin": 12,
+        "evidence": [
+          "title: validation or testing",
+          "abstract: validation or testing"
+        ]
+      },
+      "recency": "new",
+      "age_days": 1,
+      "arxiv_url": "https://arxiv.org/abs/2612.05567",
+      "pdf_url": "https://arxiv.org/pdf/2612.05567.pdf"
+    },
+    {
+      "id": "2612.05465",
+      "anchor": "paper-2612-05465",
+      "title": "MDGS: Leveraging Temporal Consistency through Motion Dictionary Learning for Dynamic Gaussian Splatting",
+      "authors": [
+        "The Hiep Nguyen",
+        "Thanh Trieu Le Vo",
+        "Minh Phuc Nguyen",
+        "Duc Dung Nguyen"
+      ],
+      "abstract": "Dynamic Gaussian Splatting has recently emerged as a high-performance paradigm for the real-time reconstruction and rendering of non-rigid scenes. Despite its potential, existing methodologies for autonomous driving often necessitate costly manual 3D annotations, such as bounding box priors and object tracks, to supervise motion decomposition. Conversely, contemporary self-supervised alternatives frequently rely on redundant motion parameterizations and uniform temporal modeling, which fail to prioritize capacity for highly dynamic frames. To address these limitations, we introduce MDGS, a self-supervised framework that represents object motion through a learnable shared dictionary of piecewise cubic Bézier motion primitives. Within this architecture, each Gaussian adaptively selects a sparse combination of primitives via a lightweight routing network. We further introduce learnable temporal knot reparameterization to adaptively allocate temporal modeling capacity to difficult time intervals during optimization. Finally, we propose a geometry-aware pseudo-view augmentation strategy that synthesizes intermediate supervisory views via depth warping and pose interpolation, improving training robustness under sparse viewpoint and temporal coverage.",
+      "short_abstract": "Dynamic Gaussian Splatting has recently emerged as a high-performance paradigm for the real-time reconstruction and rendering of non-rigid scenes. Despite its potential, existing methodologies for autonomous driving often necessitate costly manual 3D...",
+      "published": "2026-12-03",
+      "updated": "2026-12-03",
+      "category": "Cross-cutting / Other",
+      "primary_category": "Cross-cutting / Other",
+      "tags": [],
+      "classification": {
+        "confidence": "low",
+        "score": 5,
+        "margin": 3,
+        "evidence": [
+          "Systems, Deployment & Connectivity: abstract: deployment or real-time",
+          "Systems, Deployment & Connectivity: abstract: communications",
+          "Safety, Security & Verification: abstract: robustness"
+        ]
+      },
+      "recency": "new",
+      "age_days": 1,
+      "arxiv_url": "https://arxiv.org/abs/2612.05465",
+      "pdf_url": "https://arxiv.org/pdf/2612.05465.pdf"
+    },
+    {
+      "id": "2612.05416",
+      "anchor": "paper-2612-05416",
+      "title": "UniCORN: Unified Vision-Centric 4D Occupancy Forecasting and ReasoNing for Autonomous Driving",
+      "authors": [
+        "Yuxiang Yang",
+        "Jiaru Zhong",
+        "Huaiyuan Xu",
+        "Junliang Chen",
+        "Yi Wang",
+        "Lap-Pui Chau"
+      ],
+      "abstract": "Understanding and reasoning about 3D environmental dynamics of diverse traffic scenes are both critical for safe navigation in autonomous driving. Existing priors can solely understand spatio temporal dynamics by a 4D occupancy forecaster, or ratiocinate 3D scenarios using a Vision-Language Model (VLM), with these two functionalities confined to separate systems. To bridge this divide, we propose UniCORN, a vision-centric framework that unifies 4D perception and reasoning within a consolidated VLM. By aligning 4D geometric representation and textual semantics into a shared latent space using a semantic-guided interaction module, UniCORN unifies the understanding and causal reasoning of 4D scene dynamics with a consolidated model. To support the training and standardized evaluation of future-oriented 4D reasoning, we introduce DriveReason-4D, the first largescale and temporally grounded 4D Visual Question Answering (VQA) benchmark for dynamic driving scenes. Given only historical multi-view observations, models are required to reason about future scene evolution. DriveReason-4D contains over 102K future-oriented QA pairs with human-verified Chain-of-Thought (CoT) rationales. Extensive experiments on nuScenes, OpenOccupancy, and DriveReason-4D demonstrate that UniCORN achieves competitive or better performance in both 4D occupancy forecasting and future-oriented scene reasoning.",
+      "short_abstract": "Understanding and reasoning about 3D environmental dynamics of diverse traffic scenes are both critical for safe navigation in autonomous driving. Existing priors can solely understand spatio temporal dynamics by a 4D occupancy forecaster, or ratiocinate 3D...",
+      "published": "2026-12-03",
+      "updated": "2026-12-03",
+      "category": "Prediction & World Models",
+      "primary_category": "Prediction & World Models",
+      "tags": [],
+      "classification": {
+        "confidence": "low",
+        "score": 12,
+        "margin": 1,
+        "evidence": [
+          "title: forecasting",
+          "abstract: forecasting"
+        ]
+      },
+      "recency": "new",
+      "age_days": 1,
+      "arxiv_url": "https://arxiv.org/abs/2612.05416",
+      "pdf_url": "https://arxiv.org/pdf/2612.05416.pdf"
+    },
+    {
+      "id": "2612.05243",
+      "anchor": "paper-2612-05243",
+      "title": "StreamOcc: 4D Gaussian Splatting for Stream Occupancy Forecasting",
+      "authors": [
+        "Ye Wu",
+        "Ruiqi Song",
+        "Nanxin Zeng",
+        "Junjie Cheng",
+        "Ximiao Li",
+        "Yunfeng Ai"
+      ],
+      "abstract": "Vision-based 4D occupancy forecasting provides future scene states for autonomous-driving planning. Existing methods typically predict discrete future frames through latent transition or motion propagation, making them sensitive to accumulated errors and fixed output timestamps. We propose StreamOcc, a direct 4D field modeling framework that represents the forecasting interval using structured 4D Gaussian primitives. Historical multi-view image features and the current ego state are used to iteratively refine Gaussian queries and anchors, forming a unified spatio-temporal field. Semantic occupancy at multiple target timestamps can then be sampled independently and in parallel without autoregressive rollout. The refined ego-state representation also supports future trajectory prediction. Experiments on Occ3D-nuScenes show that StreamOcc achieves the best average semantic mIoU among the compared methods, strong motion planning performance, and an inference speed of 8.0 FPS.",
+      "short_abstract": "Vision-based 4D occupancy forecasting provides future scene states for autonomous-driving planning. Existing methods typically predict discrete future frames through latent transition or motion propagation, making them sensitive to accumulated errors and...",
+      "published": "2026-12-03",
+      "updated": "2026-12-03",
+      "category": "Prediction & World Models",
+      "primary_category": "Prediction & World Models",
+      "tags": [],
+      "classification": {
+        "confidence": "high",
+        "score": 19,
+        "margin": 11,
+        "evidence": [
+          "abstract: trajectory prediction",
+          "title: forecasting",
+          "abstract: forecasting",
+          "abstract: prediction"
+        ]
+      },
+      "recency": "new",
+      "age_days": 1,
+      "arxiv_url": "https://arxiv.org/abs/2612.05243",
+      "pdf_url": "https://arxiv.org/pdf/2612.05243.pdf"
+    },
+    {
+      "id": "2612.05215",
+      "anchor": "paper-2612-05215",
+      "title": "GaussPilot: Querying Gaussian Futures for End-to-End Autonomous Driving",
+      "authors": [
+        "Rui Song",
+        "Yuhan Zhou",
+        "Tianhui Cai",
+        "Yuxiao Chen",
+        "Maximilian Igl",
+        "George Wilfert",
+        "Yun Zhang",
+        "Wenhao Ding",
+        "Boris Ivanovic",
+        "Marco Pavone",
+        "Jiaqi Ma"
+      ],
+      "abstract": "Recent work has explored accurate future prediction to improve end-to-end autonomous driving by anticipating scene evolution and potential risks. However, perfect future prediction is neither realistic nor necessary for effective planning. Instead, an effective planner should remain robust to inevitable prediction errors. To address this challenge, we propose GaussPilot, a Gaussian-based planning framework that leverages imperfect future predictions through three key components: (i) a Gaussian Scene Forecaster predicts future spatial attributes and latent features, providing structured future information without requiring explicit scene reconstruction; (ii) a Predictive Trajectory Generator generates candidate trajectories by leveraging both observed and predicted Gaussian representations, enabling planning to anticipate future scene evolution; and (iii) a Latent Simulator Proxy evaluates these trajectories through spatiotemporal Gaussian attention, learns planning utility from simulator supervision, and guides trajectory generation through differentiable optimization. By querying Gaussian features, GaussPilot enables future-aware planning without requiring accurate future scene reconstruction. Our experiments show that GaussPilot achieves top-ranking performance on both open-loop (NAVSIM v1 and v2) and closed-loop (NavSafe-$\\infty$) benchmarks, while demonstrating robust planning under increasingly severe future prediction errors.",
+      "short_abstract": "Recent work has explored accurate future prediction to improve end-to-end autonomous driving by anticipating scene evolution and potential risks. However, perfect future prediction is neither realistic nor necessary for effective planning. Instead, an...",
+      "published": "2026-12-03",
+      "updated": "2026-12-03",
+      "category": "End-to-End & VLA",
+      "primary_category": "End-to-End & VLA",
+      "tags": [
+        "Simulation"
+      ],
+      "classification": {
+        "confidence": "high",
+        "score": 36,
+        "margin": 30,
+        "evidence": [
+          "title: end-to-end driving",
+          "abstract: end-to-end driving",
+          "title: end-to-end",
+          "abstract: end-to-end"
+        ]
+      },
+      "recency": "new",
+      "age_days": 1,
+      "arxiv_url": "https://arxiv.org/abs/2612.05215",
+      "pdf_url": "https://arxiv.org/pdf/2612.05215.pdf"
+    },
+    {
+      "id": "2612.05187",
+      "anchor": "paper-2612-05187",
+      "title": "Why Reconstruction Hurts Driving: Minimal Sufficient World-Action Models via Action-Sensitive Bisimulation Flow Matching",
+      "authors": [
+        "Jianxun Cui",
+        "Ping Wu",
+        "Tianhao Yang",
+        "Xiaoji Zhou",
+        "Shen Zhang",
+        "Jiabao Zhang"
+      ],
+      "abstract": "World-Action Models (WAMs) unify predictive world modeling with closed-loop policy generation for autonomous driving, yet prevailing pixel-level and unconstrained latent reconstruction objectives suffer from a severe objective mismatch in complex urban scenes. We propose MinSu-WAM, a decoder-free Minimal Sufficient World-Action Model replacing generative observation reconstruction with Action-Sensitive Bisimulation Metric (ASBM) contraction, deterministic information bottleneck regularization, decoupled residual rectified-flow latent dynamics, and zero-initialized residual world guidance. Modeling driving as an Exogenous-Endogenous Block MDP, we prove that observation reconstruction induces exogenous mutual information that strictly inflates Conditional Flow Matching (CFM) action velocity variance (Theorem 1), whereas an ASBM-contracted latent flow WAM admits a closed-loop suboptimality bound independent of exogenous dimension and entropy (Theorem 2). Auditing 850 real-world Occ3D-nuScenes scenes shows that 73.8% of temporal 3D dynamics stem from exogenous background; across real-world probing and 1,800 closed-loop MetaDrive evaluations, MinSu-WAM cuts CFM velocity variance by 2.82x and achieves the highest route completion (61.0%) and success rate (29.0%) at 248 Hz. By substituting generative observation fidelity with provably exogenous-invariant, control-sufficient latent geometry, this work establishes a principled foundation for safe, lightweight, and shift-resilient driving world models.",
+      "short_abstract": "World-Action Models (WAMs) unify predictive world modeling with closed-loop policy generation for autonomous driving, yet prevailing pixel-level and unconstrained latent reconstruction objectives suffer from a severe objective mismatch in complex urban...",
+      "published": "2026-12-03",
+      "updated": "2026-12-03",
+      "category": "Cross-cutting / Other",
+      "primary_category": "Cross-cutting / Other",
+      "tags": [
+        "World Model"
+      ],
+      "classification": {
+        "confidence": "low",
+        "score": 4,
+        "margin": 0,
+        "evidence": [
+          "Human Factors & Policy: abstract: law or policy",
+          "Prediction & World Models: abstract: world model"
+        ]
+      },
+      "recency": "new",
+      "age_days": 1,
+      "arxiv_url": "https://arxiv.org/abs/2612.05187",
+      "pdf_url": "https://arxiv.org/pdf/2612.05187.pdf"
+    },
+    {
+      "id": "2612.05079",
+      "anchor": "paper-2612-05079",
+      "title": "R$^3$-Seg: Relate, Refine, and Retrospect for Open-Vocabulary Road-Scene Segmentation",
+      "authors": [
+        "Dianyu Yin",
+        "Guanxi Fu",
+        "Mengfan Liu",
+        "Xuefei Yu",
+        "Hesheng Wang"
+      ],
+      "abstract": "Open-vocabulary road-scene segmentation, gaining much attention in autonomous driving recently, requires generalization to both unseen categories and new visual domains. However, appearance shifts can disrupt the pretrained alignment between pixel features and category semantics. Supervision over a limited set of categories can also bias adaptation toward supervised classes. To address these challenges, we propose R$^3$-Seg, a model that uses category relations to transfer semantic knowledge beyond supervised classes, while preserving pretrained pixel-semantic alignment. It integrates a graph attention network, refinement of pixel-category alignment, and cross-view knowledge retrospection to enhance cross-domain and unseen-category generalization. Across the Cityscapes, ACDC, BDD100K, and Mapillary Vistas datasets, R$^3$-Seg obtains average mIoUs of 59.92% and 62.07% under the inductive and transductive protocols, respectively. Both averages are the highest among the compared methods. Meanwhile, R$^3$-Seg retains over 95% of its clean-input mIoU under an 80% reduction in either brightness or contrast, which demonstrates strong stability and robustness.",
+      "short_abstract": "Open-vocabulary road-scene segmentation, gaining much attention in autonomous driving recently, requires generalization to both unseen categories and new visual domains. However, appearance shifts can disrupt the pretrained alignment between pixel features...",
+      "published": "2026-12-03",
+      "updated": "2026-12-03",
+      "category": "Cross-cutting / Other",
+      "primary_category": "Cross-cutting / Other",
+      "tags": [],
+      "classification": {
+        "confidence": "low",
+        "score": 2,
+        "margin": 0,
+        "evidence": [
+          "Safety, Security & Verification: abstract: robustness",
+          "Systems, Deployment & Connectivity: abstract: communications"
+        ]
+      },
+      "recency": "new",
+      "age_days": 1,
+      "arxiv_url": "https://arxiv.org/abs/2612.05079",
+      "pdf_url": "https://arxiv.org/pdf/2612.05079.pdf"
+    },
+    {
+      "id": "2612.05069",
+      "anchor": "paper-2612-05069",
+      "title": "CAMEO: Context-Aware Multimodal End-to-End Optimal Control",
+      "authors": [
+        "Tianyu Zhou",
+        "Zihao Liang",
+        "Zehui Lu",
+        "Shunan Yin",
+        "Shaoshuai Mou"
+      ],
+      "abstract": "This paper proposes Context-Aware Multimodal End-to-End Optimal Control (CAMEO), a framework that learns task objective functions from demonstrations while embedding them within a model-based solver that rigidly preserves analytical system dynamics and explicit constraints. The learned objective evaluates trajectories conditioned on visual observations, task context, and system information. Sampling-Based Optimization generates control sequences through model rollouts and objective evaluations, avoiding repeated differentiation of the multimodal objective during trajectory optimization. To train the objective end-to-end, we develop a Gradient Generator that efficiently computes analytical trajectory gradients without Hessian computations or a control-Hessian invertibility requirement. The proposed framework is validated on the LIBERO benchmark and the Waymo Open Dataset. The run-time inference frequency is 27.6 Hz for manipulation and 221 Hz for autonomous driving. The experiments also demonstrate zero-shot adaptability to varying constraints and obstacle avoidance without retraining.",
+      "short_abstract": "This paper proposes Context-Aware Multimodal End-to-End Optimal Control (CAMEO), a framework that learns task objective functions from demonstrations while embedding them within a model-based solver that rigidly preserves analytical system dynamics and...",
+      "published": "2026-12-03",
+      "updated": "2026-12-03",
+      "category": "End-to-End & VLA",
+      "primary_category": "End-to-End & VLA",
+      "tags": [
+        "Benchmark"
+      ],
+      "classification": {
+        "confidence": "medium",
+        "score": 12,
+        "margin": 4,
+        "evidence": [
+          "title: end-to-end",
+          "abstract: end-to-end"
+        ]
+      },
+      "recency": "new",
+      "age_days": 1,
+      "arxiv_url": "https://arxiv.org/abs/2612.05069",
+      "pdf_url": "https://arxiv.org/pdf/2612.05069.pdf"
+    },
+    {
+      "id": "2612.05038",
+      "anchor": "paper-2612-05038",
+      "title": "Disentangling 3D Gestalt Completion and Dual-Uncertainty Blind-Spot Reasoning in Autonomous Driving",
+      "authors": [
+        "Zhenyu Li"
+      ],
+      "abstract": "Autonomous-driving vision-language models (VLMs) increasingly answer 3D spatial queries, yet existing benchmarks equate absent surface returns with empty space and conflate geometric occlusion, occluded-zone occupancy risk, and model predictive uncertainty. Across 4,649 SemanticKITTI SSC keyframes, we audit 36,134 diagnostic QA pairs and build OccReason-KITTI-Clean (21,049 train / 4,716 Val 08) with single-scan visible anchors, chance-level text/letter probes, and 1:1 matched-occluded-zone occupancy tests (ENV), where 10-feature geometric rules reach 54.68% AUROC. We propose Dual-Head QG-3DGC, uniting 3D frustum completion, paraxial Beer-Lambert attenuation, Metric 3D RoI context-halo pooling, stop-gradient heads, and a 36-token Qwen2.5-VL-7B LoRA bridge. On Val 08, RGB-Only LoRA leads All-6, whereas pure-3D QG-3DGC reaches 72.05% ENV AUROC (75.00% 1:1 bipartite matching, 4.6* lower ECE), cuts horizon MAE to 2.66 m (+17.06%), and cuts AURC to 30.50%, while 36-token LoRA attains 57.55% All-6, 68.83% ENV AUROC, and 27.23% AURC.",
+      "short_abstract": "Autonomous-driving vision-language models (VLMs) increasingly answer 3D spatial queries, yet existing benchmarks equate absent surface returns with empty space and conflate geometric occlusion, occluded-zone occupancy risk, and model predictive uncertainty....",
+      "published": "2026-12-03",
+      "updated": "2026-12-03",
+      "category": "Safety, Security & Verification",
+      "primary_category": "Safety, Security & Verification",
+      "tags": [],
+      "classification": {
+        "confidence": "low",
+        "score": 8,
+        "margin": 6,
+        "evidence": [
+          "title: uncertainty",
+          "abstract: uncertainty"
+        ]
+      },
+      "recency": "new",
+      "age_days": 1,
+      "arxiv_url": "https://arxiv.org/abs/2612.05038",
+      "pdf_url": "https://arxiv.org/pdf/2612.05038.pdf"
+    },
+    {
+      "id": "2612.05977",
+      "anchor": "paper-2612-05977",
+      "title": "Beyond Joint Generation: Learning Visual--Action Consistency in World Action Models for Cross-Embodiment Navigation",
+      "authors": [
+        "Yingnan Guo",
+        "Jintao Kong",
+        "Zedong Chu",
+        "Minghua Luo",
+        "Zhicheng Liu",
+        "Yanfen Shen",
+        "Weihuang Chen",
+        "Yu Zhang",
+        "Xiaolong Wu",
+        "Mu Xu"
+      ],
+      "abstract": "World action models (WAMs) jointly generate future observations and actions, yet individually plausible outputs may not describe the same physical transition. Existing consistency objectives mainly compare predicted transitions with externally specified or executed actions, leaving mismatches within freely generated visual--action pairs without a direct training objective. We call this the Visual--Action Consistency Gap (VACG) and introduce NaviX-WAM, a navigation WAM that learns within-sample consistency during pre-training and reinforcement-learning post-training. NaviX-WAM represents visual observations and waypoint actions as an interleaved latent sequence in a single diffusion backbone. After bootstrapping locomotion priors from pseudo-trajectories recovered from egocentric videos, Transition-Consistent Anchor Conditioning (TCAC) randomly reveals sparse visual and action anchors and requires the model to complete the remaining sequence under a shared physical transition. Visual--Action Intra-Sample Trajectory Alignment (VISTA) recovers ego-motion from freely generated videos and aligns it with the jointly generated action trajectory, while task-specific rewards preserve navigation performance. The same text-conditioned architecture is separately adapted to ground robots, UAVs, and autonomous vehicles. Across CityWalker, OpenFly, and nuScenes, NaviX-WAM achieves leading or competitive performance, including a $9.3^\\circ$ scenario-mean MAOE on CityWalker. On OpenFly test-unseen, it improves success rate from $26.2\\%$ to $64.3\\%$ and SPL from $18.0\\%$ to $52.4\\%$ over the benchmark baseline. Ablations in factual and counterfactual settings show that the full model yields the lowest trajectory error, the highest directional agreement, and the strongest response to action interventions, confirming that the gains arise from reducing VACG rather than improving either modality in isolation.",
+      "short_abstract": "World action models (WAMs) jointly generate future observations and actions, yet individually plausible outputs may not describe the same physical transition. Existing consistency objectives mainly compare predicted transitions with externally specified or...",
+      "published": "2026-12-03",
+      "updated": "2026-12-03",
+      "category": "Prediction & World Models",
+      "primary_category": "Prediction & World Models",
+      "tags": [
+        "World Model"
+      ],
+      "classification": {
+        "confidence": "medium",
+        "score": 16,
+        "margin": 8,
+        "evidence": [
+          "title: world model",
+          "abstract: world model"
+        ]
+      },
+      "recency": "new",
+      "age_days": 1,
+      "arxiv_url": "https://arxiv.org/abs/2612.05977",
+      "pdf_url": "https://arxiv.org/pdf/2612.05977.pdf"
+    },
+    {
+      "id": "2612.05969",
+      "anchor": "paper-2612-05969",
+      "title": "Rare Chance-Constrained Freeway Traffic Control via Large Deviation Approximations",
+      "authors": [
+        "Rui Xu",
+        "Shanyin Tong",
+        "Xuan Di"
+      ],
+      "abstract": "We develop a rare chance-constrained optimal control framework for freeway traffic modeled by a second-order partial differential equation coupled with a ramp queue. The framework maximizes traffic efficiency under uncertain mainline inflow and ramp demand, while joint or individual chance constraints limit the probabilities of excessive mainline density, ramp queue spillover, and large speed differences. To enforce them without sampling, we approximate these probabilities by large deviation theory with first- and second-order reliability methods (FORM and SORM). These approximations convert the chance-constrained problem into a tractable deterministic nonlinear optimization problem, whose size is independent of the risk threshold. We establish sufficient conditions under which its solution is feasible for the original problem. Experiments cover ramp metering in human-driven traffic and its combination with autonomous vehicle velocity control in mixed traffic. In human-driven traffic, our method satisfies the chance constraint for risk thresholds of 0.5% and 5% on every seed without weight tuning, unlike conditional value-at-risk (CVaR) and scenario-based min-max control. In mixed traffic, it has higher throughput and smaller ramp delay than CVaR and feedback ramp metering.",
+      "short_abstract": "We develop a rare chance-constrained optimal control framework for freeway traffic modeled by a second-order partial differential equation coupled with a ramp queue. The framework maximizes traffic efficiency under uncertain mainline inflow and ramp demand,...",
+      "published": "2026-12-03",
+      "updated": "2026-12-03",
+      "category": "Control & Vehicle Dynamics",
+      "primary_category": "Control & Vehicle Dynamics",
+      "tags": [],
+      "classification": {
+        "confidence": "low",
+        "score": 8,
+        "margin": 8,
+        "evidence": [
+          "title: control",
+          "abstract: control"
+        ]
+      },
+      "recency": "new",
+      "age_days": 1,
+      "arxiv_url": "https://arxiv.org/abs/2612.05969",
+      "pdf_url": "https://arxiv.org/pdf/2612.05969.pdf"
+    },
+    {
+      "id": "2612.05478",
+      "anchor": "paper-2612-05478",
+      "title": "FSC-PPO: Multi-Agent Reinforcement Learning on ORCA Feasible Velocity Sets for Safe Navigation",
+      "authors": [
+        "Jialin Ying",
+        "Guohua Wu",
+        "Yihuan Liao"
+      ],
+      "abstract": "In multi-agent systems such as warehouse mobile robots, drone swarms, and autonomous vehicle fleets, agents must avoid collisions and reach their goals cooperatively using only local sensing. However, existing safe reinforcement learning methods either rely on heuristic reward shaping, expected cost constraints, or learned barrier functions whose safety is difficult to verify rigorously, or apply post-hoc projection to policy outputs, introducing gradient aliasing and entropy regularization distortion. To address these limitations, we propose Feasible-Set-Coordinate Proximal Policy Optimization (FSC-PPO). Each agent constructs its feasible velocity set online, uses a gauge map to establish a bijection between a fixed latent sampling space and the interior of the feasible velocity set, and invokes a fallback mechanism when the set is degenerate or empty. This enables the policy to sample and train directly within the feasible velocity set, so that safety is governed structurally by the set construction. Theoretical analysis establishes problem equivalence before and after the mapping, derives online-checkable safety criteria, and bounds the suboptimality gap of the restricted policy class. Experiments demonstrate that FSC-PPO achieves high safety alongside superior sample efficiency and task completion, and generalizes zero-shot to substantially larger teams.",
+      "short_abstract": "In multi-agent systems such as warehouse mobile robots, drone swarms, and autonomous vehicle fleets, agents must avoid collisions and reach their goals cooperatively using only local sensing. However, existing safe reinforcement learning methods either rely...",
+      "published": "2026-12-03",
+      "updated": "2026-12-03",
+      "category": "Planning & Decision-Making",
+      "primary_category": "Planning & Decision-Making",
+      "tags": [
+        "Reinforcement Learning"
+      ],
+      "classification": {
+        "confidence": "low",
+        "score": 6,
+        "margin": 2,
+        "evidence": [
+          "title: navigation"
+        ]
+      },
+      "recency": "new",
+      "age_days": 1,
+      "arxiv_url": "https://arxiv.org/abs/2612.05478",
+      "pdf_url": "https://arxiv.org/pdf/2612.05478.pdf"
+    },
+    {
+      "id": "2612.05452",
+      "anchor": "paper-2612-05452",
+      "title": "Photo2Pano: Calibration-Free Cross-Modal Camera Orientation and Field-of-View Estimation by Matching Photographs to Synthetic Panoramas",
+      "authors": [
+        "Martin Kubicka",
+        "Martin Cadik",
+        "Tomas Polasek"
+      ],
+      "abstract": "Many outdoor photos carry a location tag, yet almost none record camera orientation. Naming mountain peaks, anchoring outdoor augmented reality, verifying images, and navigating drones or autonomous vehicles all require the missing 3-DoF orientation. Existing methods match skylines, edges, or semantic segments to a panorama rendered from a digital elevation model (DEM). However, they require a known field-of-view (FoV) and fail when clouds, snow, or foreground objects hide those cues. We present Photo2Pano, a cross-modal transformer that predicts the 3-DoF orientation of an uncalibrated photo from a rendered DEM panorama. Operating without a known FoV, it remains accurate even under partial occlusion, weather, and seasonal changes. Further, we introduce the Photo2Pano dataset, pairing over 20,000 mountain photos with rendered panoramas, ground-truth poses, and FoVs for training and evaluation. Compared with baselines given a known FoV on an established benchmark, Photo2Pano reduces the best mean error almost threefold and the best median by a quarter. Moreover, an auxiliary head estimates the FoV comparably to single-image methods fine-tuned on the Photo2Pano dataset. Code, models and the dataset are available at https://cphoto.fit.vutbr.cz/photo2pano.",
+      "short_abstract": "Many outdoor photos carry a location tag, yet almost none record camera orientation. Naming mountain peaks, anchoring outdoor augmented reality, verifying images, and navigating drones or autonomous vehicles all require the missing 3-DoF orientation. Existing...",
+      "published": "2026-12-03",
+      "updated": "2026-12-03",
+      "category": "Perception & Sensor Fusion",
+      "primary_category": "Perception & Sensor Fusion",
+      "tags": [
+        "Dataset",
+        "Benchmark"
+      ],
+      "classification": {
+        "confidence": "low",
+        "score": 8,
+        "margin": 8,
+        "evidence": [
+          "title: camera",
+          "abstract: camera"
+        ]
+      },
+      "recency": "new",
+      "age_days": 1,
+      "arxiv_url": "https://arxiv.org/abs/2612.05452",
+      "pdf_url": "https://arxiv.org/pdf/2612.05452.pdf"
+    },
+    {
+      "id": "2612.05101",
+      "anchor": "paper-2612-05101",
+      "title": "Localized Hebbian Learning Stability of Large-Scale On-line Active Learning Systems",
+      "authors": [
+        "Shuiwen Shen",
+        "Xiaodong Zhu",
+        "Honglei Zhang",
+        "Shangdong Yang",
+        "Yan Xiao",
+        "Qiong-zhong Chen",
+        "Zhihui Lin",
+        "Shubao Zhang"
+      ],
+      "abstract": "Localising prediction error transforms the stability analysis of deep online learning from a globally coupled problem into one defined at the level of individual layers. This matters for deployed systems such as autonomous vehicles and robots, where sensory conditions change continuously and labelled targets are unavailable at run time. In conventional adaptation driven by error signals, an output residual must travel through many nonlinear layers before internal parameters can be updated, making convergence difficult to certify. This paper develops a local stability theory for online active learning systems in which each layer is corrected by its own mismatch. The local mismatch decouples the hierarchy, assigns each layer a Lyapunov energy that cannot increase, and extends stability from one representative layer to the entire system. A network based on predictive coding provides a concrete realisation: states in higher layers generate descending predictions for lower layers, where local errors are evaluated against ascending feedforward estimates. Through variational free energy minimisation, the same construction separates rapid representation inference from slower parameter learning and links prior protection to the Fisher metric. With strictly monotonic activations in hidden layers and sensing that evolves continuously in time, the resulting stability certificate remains independent of network depth and parameter count.",
+      "short_abstract": "Localising prediction error transforms the stability analysis of deep online learning from a globally coupled problem into one defined at the level of individual layers. This matters for deployed systems such as autonomous vehicles and robots, where sensory...",
+      "published": "2026-12-03",
+      "updated": "2026-12-03",
+      "category": "Cross-cutting / Other",
+      "primary_category": "Cross-cutting / Other",
+      "tags": [],
+      "classification": {
+        "confidence": "low",
+        "score": 2,
+        "margin": 0,
+        "evidence": [
+          "Prediction & World Models: abstract: prediction",
+          "Systems, Deployment & Connectivity: abstract: communications"
+        ]
+      },
+      "recency": "new",
+      "age_days": 1,
+      "arxiv_url": "https://arxiv.org/abs/2612.05101",
+      "pdf_url": "https://arxiv.org/pdf/2612.05101.pdf"
+    },
+    {
+      "id": "2612.05018",
+      "anchor": "paper-2612-05018",
+      "title": "Variable Platooning for Modular Autonomous Vehicles in Last-Mile Logistics",
+      "authors": [
+        "Rongchao Yang",
+        "Peng Sun",
+        "W. Y. Szeto",
+        "Junfang Tian",
+        "Rui Jiang"
+      ],
+      "abstract": "Modular autonomous vehicles (MAVs), characterized by their flexible platooning capabilities, offer a promising solution for improving operational efficiency in urban last-mile logistics. This study investigates the modular autonomous vehicle variable platooning problem (MAVVPP). A mixed-integer linear programming (MILP) model is formulated to minimize the total energy cost. To solve this problem, an enhanced Benders decomposition algorithm is proposed, incorporating several problem-specific inequalities and strengthened feasibility cuts to accelerate convergence. For large-scale instances, a platooning-enhanced adaptive large neighborhood search (ALNS) algorithm is designed, with tailored initial solution generation and platoon-oriented destroy and repair operators. Numerical experiments demonstrate that the enhanced Benders algorithm obtains feasible solutions for all 84 tested small- and medium-scale instances and solves 70 of them to optimality. The ALNS provides solutions close to the Benders benchmarks at substantially shorter computation times and exhibits consistent solution quality on instances with up to 160 customers. A sensitivity analysis reveals that platooning benefits depend on both the energy-saving coefficient and the spatial distribution of customers. At a platooning saving coefficient of 0.2, reductions in total energy cost relative to the solo-driving baseline range from 5.63% to 17.09% across the 18 instances. Relative savings are greatest for clustered instances and do not increase consistently with the number of customers. These findings support the energy-saving potential of MAV platooning and highlight the importance of considering customer spatial characteristics when evaluating its operational value.",
+      "short_abstract": "Modular autonomous vehicles (MAVs), characterized by their flexible platooning capabilities, offer a promising solution for improving operational efficiency in urban last-mile logistics. This study investigates the modular autonomous vehicle variable...",
+      "published": "2026-12-03",
+      "updated": "2026-12-03",
+      "category": "Cross-cutting / Other",
+      "primary_category": "Cross-cutting / Other",
+      "tags": [],
+      "classification": {
+        "confidence": "low",
+        "score": 0,
+        "margin": 0,
+        "evidence": [
+          "no strong primary-topic signal"
+        ]
+      },
+      "recency": "new",
+      "age_days": 1,
+      "arxiv_url": "https://arxiv.org/abs/2612.05018",
+      "pdf_url": "https://arxiv.org/pdf/2612.05018.pdf"
+    },
+    {
+      "id": "2612.04922",
+      "anchor": "paper-2612-04922",
+      "title": "Coarse-to-Refine: Trajectory Self-Refinement in Single Autoregressive Pass for Driving VLA",
+      "authors": [
+        "Canyu Chen",
+        "Yuguang Yang",
+        "Jianing Pang",
+        "Zhewen Tan",
+        "Cheng Chi",
+        "Chunyang Liu",
+        "Kehua Sheng",
+        "Linlin Yang",
+        "Xiaoyan Luo",
+        "Bo Zhang",
+        "Yan Wang",
+        "Baochang Zhang"
+      ],
+      "abstract": "Vision-language-action (VLA) models have emerged as a promising paradigm for autonomous driving trajectory planning. While explicit test-time thinking has driven mainstream progress in Large Language Models (LLMs), how to effectively utilize reasoning in driving VLA remains unsettled. We revisit this gap through Coarse-to-Refine (C2R), a trajectory self-refinement framework for driving VLA that completes refinement in a single autoregressive pass. C2R first predicts a coarse trajectory, performs explicit reasoning over it, and then generates a refined trajectory autoregressively. We show that the refinement formulation itself drives Imitation Learning improvement while enabling Reinforcement Learning to utilize reasoning content for further optimization. C2R establishes VLA state-of-the-art performance across standard and challenging benchmarks, achieving 92.1 PDMS on NAVSIM v1, 90.4 EPDMS$^\\dagger$ on NAVSIM v2, and 49.6 EPDMS on NavHard. EPDMS$^\\dagger$ denotes the bug-fixed EPDMS metric released by the official repository of NAVSIM v2. Code: https://mashiroln.github.io/coarse2refine/ .",
+      "short_abstract": "Vision-language-action (VLA) models have emerged as a promising paradigm for autonomous driving trajectory planning. While explicit test-time thinking has driven mainstream progress in Large Language Models (LLMs), how to effectively utilize reasoning in...",
+      "published": "2026-12-02",
+      "updated": "2026-12-02",
+      "category": "End-to-End & VLA",
+      "primary_category": "End-to-End & VLA",
+      "tags": [
+        "Benchmark",
+        "VLA",
+        "Reinforcement Learning",
+        "Imitation Learning"
+      ],
+      "classification": {
+        "confidence": "high",
+        "score": 24,
+        "margin": 16,
+        "evidence": [
+          "title: vision-language-action",
+          "abstract: vision-language-action"
+        ]
+      },
+      "recency": "new",
+      "age_days": 2,
+      "arxiv_url": "https://arxiv.org/abs/2612.04922",
+      "pdf_url": "https://arxiv.org/pdf/2612.04922.pdf"
+    },
     {
       "id": "2612.03708",
       "anchor": "paper-2612-03708",
@@ -806,6 +1494,39 @@
       "age_days": 3,
       "arxiv_url": "https://arxiv.org/abs/2612.02878",
       "pdf_url": "https://arxiv.org/pdf/2612.02878.pdf"
+    },
+    {
+      "id": "2612.04395",
+      "anchor": "paper-2612-04395",
+      "title": "A Five-Era Taxonomy and Benchmark Framework for Lane Detection: From Classical Heuristics to Vision Foundation Models in Autonomous Driving",
+      "authors": [
+        "Nitin Vishnoi"
+      ],
+      "abstract": "This survey paper traces the technological history of lane detection systems over the last quarter century, discussing paradigm shifts from classical computer vision methods to modern foundation models. The evolution is divided into five eras: Classical Vision-based (2000-2010), Feature + Geometry (2006-2014), CNN Segmentation (2015-2019), Anchor/Curve-based and Transformer Methods (2020-2022), and the Foundation Model generation (2023-present). Each phase is discussed based on methodological developments, pivotal contributions, performance attributes, and shortcomings. The survey synthesizes the original literature, showing how machine learning, deep learning, and scale-based pre-training have tackled robustness, generalization and real-time issues. We identify research gaps in edge cases, system integration, and suggest future directions towards cohesive perception models achieving optimal accuracy, efficiency, and interpretability.",
+      "short_abstract": "This survey paper traces the technological history of lane detection systems over the last quarter century, discussing paradigm shifts from classical computer vision methods to modern foundation models. The evolution is divided into five eras: Classical...",
+      "published": "2026-11-30",
+      "updated": "2026-11-30",
+      "category": "Perception & Sensor Fusion",
+      "primary_category": "Perception & Sensor Fusion",
+      "tags": [
+        "Benchmark",
+        "Survey",
+        "Explainability"
+      ],
+      "classification": {
+        "confidence": "medium",
+        "score": 15,
+        "margin": 12,
+        "evidence": [
+          "abstract: perception",
+          "title: lane detection",
+          "abstract: lane detection"
+        ]
+      },
+      "recency": "new",
+      "age_days": 4,
+      "arxiv_url": "https://arxiv.org/abs/2612.04395",
+      "pdf_url": "https://arxiv.org/pdf/2612.04395.pdf"
     },
     {
       "id": "2612.00943",
@@ -31575,29 +32296,31 @@
     {
       "id": "2608.07621",
       "anchor": "paper-2608-07621",
-      "title": "CMU-Drive and V2V-VLA: Cooperative Multi-agent Unified Driving with Reasoning Benchmark and Vehicle-to-Vehicle Vision-Language-Action Models",
+      "title": "CMU-Drive: Cooperative Multi-agent Unified Driving with Reasoning",
       "authors": [
         "Hsu-kuang Chiu",
+        "Chien-Yi Wang",
+        "Min-Hung Chen",
+        "Deva Ramanan",
+        "John M. Dolan",
         "Stephen F. Smith"
       ],
-      "abstract": "Vision-Language-Action (VLA) models have recently achieved impressive performance for end-to-end autonomous driving, yet existing approaches are primarily designed for an individual single autonomous driving agent with limited support for cooperative perception, reasoning, and planning. We present Cooperative Multi-agent Unified Driving with Reasoning (CMU-Drive), a closed-loop end-to-end benchmark for evaluating cooperative autonomous driving with multiple connected autonomous vehicles (CAVs) operating in safety-critical driving scenarios with background traffic participants. We further propose Vehicle-to-Vehicle Vision-Language-Action (V2V-VLA), a cooperative VLA model that integrates cooperative driving into a single forward pass by jointly generating driving actions, future waypoints, language reasoning, and communication policies. Experiments on CMU-Drive establish the first benchmark and baseline for cooperative VLA driving and provide a foundation for future research on multi-agent, closed-loop, end-to-end cooperative autonomous driving. Our code, benchmark, and model checkpoint will be publicly released to facilitate open-source research.",
+      "abstract": "Vision-Language-Action (VLA) models have recently achieved impressive performance for end-to-end autonomous driving, yet existing approaches are primarily designed for an individual single autonomous driving agent with limited support for cooperative perception, reasoning, and planning. We present Cooperative Multi-agent Unified Driving with Reasoning (CMU-Drive), a closed-loop end-to-end benchmark for evaluating cooperative autonomous driving with multiple connected autonomous vehicles (CAVs) operating in safety-critical driving scenarios with background traffic participants. We further propose Vehicle-to-Vehicle Vision-Language-Action (V2V-VLA), a cooperative VLA model that generates driving actions, language reasoning, communication policies, and future waypoints. Experimental results demonstrate that our proposed model outperforms single-agent and multi-agent baselines, achieving relative improvements of 17.22% in overall driving score and 27.28% in overall success rate. Notably, in emergency braking scenarios, our model achieves relative improvements of 26.44% in driving score and 57.13% in success rate. Our work provides a foundation for future research on multi-agent, closed-loop, end-to-end cooperative autonomous driving. Our code, benchmark, and model checkpoint will be publicly released to facilitate open-source research.",
       "short_abstract": "Vision-Language-Action (VLA) models have recently achieved impressive performance for end-to-end autonomous driving, yet existing approaches are primarily designed for an individual single autonomous driving agent with limited support for cooperative...",
       "published": "2026-08-07",
       "updated": "2026-08-07",
       "category": "End-to-End & VLA",
       "primary_category": "End-to-End & VLA",
       "tags": [
-        "Benchmark",
         "Cooperative / V2X",
         "VLA"
       ],
       "classification": {
         "confidence": "medium",
-        "score": 45,
+        "score": 27,
         "margin": 3,
         "evidence": [
           "abstract: end-to-end driving",
-          "title: vision-language-action",
           "abstract: vision-language-action",
           "title: unified driving",
           "abstract: unified driving",
@@ -49051,154 +49774,6 @@
       "age_days": 179,
       "arxiv_url": "https://arxiv.org/abs/2606.09534",
       "pdf_url": "https://arxiv.org/pdf/2606.09534.pdf"
-    },
-    {
-      "id": "2606.08684",
-      "anchor": "paper-2606-08684",
-      "title": "BLUE: Toward Better Language Use in Efficient Vision-Language-Action Models for Autonomous Driving",
-      "authors": [
-        "George Ling",
-        "Lijin Yang",
-        "Hao Yang",
-        "Zhongzhan Huang"
-      ],
-      "abstract": "We present BLUE, a minimal method for better language use in vision-language-action (VLA) models for autonomous driving (AD). Through extensive analysis, we reveal that language matters on only a small fraction of routes, but on those routes it can greatly improve or degrade performance. Generating language at every frame is therefore inefficient, since most computation is spent on frames that do not benefit from language. We further show that pretrained VLA hidden states potentially already encode whether language will benefit a given frame, even though scene complexity and kinematic features alone struggle to predict this. Based on this finding, BLUE trains a lightweight gate on frozen VLA hidden states to decide per frame whether to activate language generation or predict actions directly, without modifying the backbone or requiring additional human annotation. With just a 0.11M-parameter gate, BLUE sets a new state of the art on both benchmarks, achieving 76.2% success rate on Bench2Drive and 36 driving score on Longest6 v2, while delivering 2.54x inference speedup and 8.9% success rate improvement over the backbone. BLUE provides a practical path toward efficient language-augmented AD, showing that VLA models can retain the benefits of language at a fraction of the cost. Our code, data, logs and checkpoints are fully available on https://github.com/George-Ling3/BLUE.",
-      "short_abstract": "We present BLUE, a minimal method for better language use in vision-language-action (VLA) models for autonomous driving (AD). Through extensive analysis, we reveal that language matters on only a small fraction of routes, but on those routes it can greatly...",
-      "published": "2026-06-07",
-      "updated": "2026-06-07",
-      "category": "End-to-End & VLA",
-      "primary_category": "End-to-End & VLA",
-      "tags": [
-        "VLA"
-      ],
-      "classification": {
-        "confidence": "high",
-        "score": 24,
-        "margin": 24,
-        "evidence": [
-          "title: vision-language-action",
-          "abstract: vision-language-action"
-        ]
-      },
-      "recency": "archive",
-      "age_days": 180,
-      "arxiv_url": "https://arxiv.org/abs/2606.08684",
-      "pdf_url": "https://arxiv.org/pdf/2606.08684.pdf"
-    },
-    {
-      "id": "2606.08680",
-      "anchor": "paper-2606-08680",
-      "title": "Distortion-Aware PETR for BEV Object Detection with Mixed Pinhole-Fisheye Cameras",
-      "authors": [
-        "Xiangzhong Liu"
-      ],
-      "abstract": "Fisheye cameras are widely deployed in autonomous driving perception suites for their low cost and full-coverage field of view (FOV), yet their potential remains underleveraged in 3D object detection. Severe radial distortion challenges most BEV detectors by violating the fundamental assumption of uniform sampling. To bridge this gap, we propose Distortion-Aware PETR (DAPETR), a projection-free detector tailored for mixed pinhole-fisheye camera setups. DAPETR incorporates two key learned-adaptive modules: a unified distortion-aware positional embedding that harmonizes positional encodings for image representations with fisheye geometry, and a bidirectional feature-geometry co-modulation module that mutually adapts image features and 3D positional embeddings. In our experiments on a converted KITTI-360 benchmark, we systematically compare our learned adaptive approach against PETR in polar coordinates (PolarPETR). We find that while both methods improve over the baseline, our learned modules achieve superior performance. Crucially, we uncover a negative interaction when combining both strategies, revealing that learned adaptation and explicit geometric reparameterization can conflict. Our final DAPETR model significantly advances the research and benchmark for fisheye BEV detection, providing critical insights into effective distortion-aware 3D perception design other than image rectification.",
-      "short_abstract": "Fisheye cameras are widely deployed in autonomous driving perception suites for their low cost and full-coverage field of view (FOV), yet their potential remains underleveraged in 3D object detection. Severe radial distortion challenges most BEV detectors by...",
-      "published": "2026-06-07",
-      "updated": "2026-06-07",
-      "category": "Perception & Sensor Fusion",
-      "primary_category": "Perception & Sensor Fusion",
-      "tags": [],
-      "classification": {
-        "confidence": "high",
-        "score": 35,
-        "margin": 35,
-        "evidence": [
-          "abstract: perception",
-          "title: object detection",
-          "abstract: object detection",
-          "title: camera",
-          "abstract: camera",
-          "title: bird's-eye view",
-          "abstract: bird's-eye view"
-        ]
-      },
-      "recency": "archive",
-      "age_days": 180,
-      "arxiv_url": "https://arxiv.org/abs/2606.08680",
-      "pdf_url": "https://arxiv.org/pdf/2606.08680.pdf"
-    },
-    {
-      "id": "2606.08525",
-      "anchor": "paper-2606-08525",
-      "title": "DriveReward: A Comprehensive Dataset and Generative Vision-Language Reward Model for Autonomous Driving",
-      "authors": [
-        "Qimao Chen",
-        "Fang Li",
-        "Yuechen Luo",
-        "Zehan Zhang",
-        "Haiyang Sun",
-        "Fangzhen Li",
-        "Bing Wang",
-        "Guang Chen",
-        "Yang Ji",
-        "Jiong Deng",
-        "Hongwei Xie",
-        "Hangjun Ye",
-        "Long Chen",
-        "Yi Zhang"
-      ],
-      "abstract": "Reward models play a pivotal role in reinforcement learning (RL) and multi-modal trajectory selection for autonomous driving. However, acquiring such rewards typically relies on hand-crafted rule-based objectives or perception ground truth, which hinders generalization for data-scaling. While Vision-Language Models (VLMs) have demonstrated feasibility as reward models in other domains, their effectiveness in driving tasks remains underexplored. In this work, we bridge this gap by (1) introducing DriveReward, a reasoning trajectory evaluation dataset rigorously labeled via temporally-grounded visual guidance, and augmented with counterfactual driving behaviors., (2) alongside a specialized Vision-Language Reward Model. To address the scarcity of failure cases in conventional datasets, we propose a counterfactual data annotation scheme to construct cases encompassing diverse driving styles and erroneous behaviors. Evaluations on our proposed benchmark reveal that even leading open-source and proprietary VLMs fail to excel across all tasks, highlighting significant room for improvement in existing models. Building on these findings, we subsequently tailor a specialized 1B reward model that outperforms larger VLMs on task-specific reward alignment. Finally, we validate our reward model's effectiveness by integrating it into RL finetuning and multi-modal trajectory scoring across multiple baselines, achieving performance comparable to rule-based reward calculations in both open-loop and closed-loop evaluation.",
-      "short_abstract": "Reward models play a pivotal role in reinforcement learning (RL) and multi-modal trajectory selection for autonomous driving. However, acquiring such rewards typically relies on hand-crafted rule-based objectives or perception ground truth, which hinders...",
-      "published": "2026-06-07",
-      "updated": "2026-06-07",
-      "category": "Cross-cutting / Other",
-      "primary_category": "Cross-cutting / Other",
-      "tags": [
-        "Dataset",
-        "Benchmark",
-        "Reinforcement Learning"
-      ],
-      "classification": {
-        "confidence": "low",
-        "score": 3,
-        "margin": 1,
-        "evidence": [
-          "Perception & Sensor Fusion: abstract: perception",
-          "Safety, Security & Verification: abstract: failure"
-        ]
-      },
-      "recency": "archive",
-      "age_days": 180,
-      "arxiv_url": "https://arxiv.org/abs/2606.08525",
-      "pdf_url": "https://arxiv.org/pdf/2606.08525.pdf"
-    },
-    {
-      "id": "2606.08470",
-      "anchor": "paper-2606-08470",
-      "title": "LUNA-AD: Lightweight Uncertainty-Aware Language Model with Lifelong Learning for Autonomous Driving",
-      "authors": [
-        "Ruoyu Yao",
-        "Pei Liu",
-        "Ruiguo Zhong",
-        "Mingxing Peng",
-        "Rui Yang",
-        "Jun Ma"
-      ],
-      "abstract": "While large language models (LLMs) offer promising reasoning capabilities, their integration into safety-critical driving systems is hindered by limited reasoning diversity, high computational overhead, and static learning paradigms. To address these challenges, we propose LUNA-AD, a lightweight uncertainty-aware language model with lifelong learning for autonomous driving (AD). LUNA-AD features a tri-system architecture that reconciles complex multimodal behavioral reasoning, efficient deployment, and continual refinement. We design a multi-agent analytical system to generate uncertainty-aware decision-making demonstrations through diverse hypothesis exploration. A dual-head lightweight heuristic model is distilled to unify the inference of decision distributions and textual explanations while enabling efficient deployment. Furthermore, a reflection-driven lifelong learning mechanism operates on multimodal decision outputs and preserves strategic diversity, allowing for the refinement of candidate decisions and rationales via closed-loop feedback to enhance driving robustness. Extensive experiments on nuPlan benchmarks demonstrate that LUNA-AD achieves state-of-the-art success rates under both non-reactive and reactive modes, with drastically reduced inference latency compared to existing knowledge-driven AD frameworks.",
-      "short_abstract": "While large language models (LLMs) offer promising reasoning capabilities, their integration into safety-critical driving systems is hindered by limited reasoning diversity, high computational overhead, and static learning paradigms. To address these...",
-      "published": "2026-06-07",
-      "updated": "2026-06-07",
-      "category": "Safety, Security & Verification",
-      "primary_category": "Safety, Security & Verification",
-      "tags": [
-        "Hardware / Real-Time"
-      ],
-      "classification": {
-        "confidence": "medium",
-        "score": 14,
-        "margin": 5,
-        "evidence": [
-          "abstract: safety",
-          "abstract: robustness",
-          "title: uncertainty",
-          "abstract: uncertainty"
-        ]
-      },
-      "recency": "archive",
-      "age_days": 180,
-      "arxiv_url": "https://arxiv.org/abs/2606.08470",
-      "pdf_url": "https://arxiv.org/pdf/2606.08470.pdf"
     }
   ]
 }
