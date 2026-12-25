@@ -3,8 +3,8 @@
 # 🚗 AlphaAD · Autonomous Driving Research
 
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
-![Last Update](https://img.shields.io/badge/Last%20Updated-2026--12--24-blue)
-![Total Papers](https://img.shields.io/badge/Papers-1419-green)
+![Last Update](https://img.shields.io/badge/Last%20Updated-2026--12--25-blue)
+![Total Papers](https://img.shields.io/badge/Papers-1421-green)
 ![Auto Update](https://img.shields.io/badge/Auto--Update-Daily-brightgreen)
 
 **A daily, explainable research signal for autonomous driving.**<br>
@@ -20,20 +20,20 @@ Browse one primary topic per paper, then refine the signal with method and resou
 
 ## Browse by topic
 
-All 1419 papers remain in this README. For full-text search, filters, and sorting, use the [interactive index](https://alaliqing.github.io/AlphaAD/).
+All 1421 papers remain in this README. For full-text search, filters, and sorting, use the [interactive index](https://alaliqing.github.io/AlphaAD/).
 
 | Topic | Papers | Latest | Jump |
 |:--|--:|:--|:--|
 | Perception & Sensor Fusion | 228 | 2026-12-23 | [View papers](#category-perception-sensor-fusion) |
-| Prediction & World Models | 107 | 2026-12-21 | [View papers](#category-prediction-world-models) |
-| Planning & Decision-Making | 86 | 2026-12-22 | [View papers](#category-planning-decision-making) |
-| Control & Vehicle Dynamics | 60 | 2026-12-18 | [View papers](#category-control-vehicle-dynamics) |
+| Prediction & World Models | 110 | 2026-12-24 | [View papers](#category-prediction-world-models) |
+| Planning & Decision-Making | 84 | 2026-12-22 | [View papers](#category-planning-decision-making) |
+| Control & Vehicle Dynamics | 59 | 2026-12-18 | [View papers](#category-control-vehicle-dynamics) |
 | Mapping & Localization | 40 | 2026-12-19 | [View papers](#category-mapping-localization) |
-| End-to-End & VLA | 185 | 2026-12-23 | [View papers](#category-end-to-end-vla) |
-| Safety, Security & Verification | 203 | 2026-12-23 | [View papers](#category-safety-security-verification) |
-| Systems, Deployment & Connectivity | 154 | 2026-12-22 | [View papers](#category-systems-deployment-connectivity) |
+| End-to-End & VLA | 187 | 2026-12-24 | [View papers](#category-end-to-end-vla) |
+| Safety, Security & Verification | 202 | 2026-12-23 | [View papers](#category-safety-security-verification) |
+| Systems, Deployment & Connectivity | 152 | 2026-12-22 | [View papers](#category-systems-deployment-connectivity) |
 | Human Factors & Policy | 32 | 2026-12-23 | [View papers](#category-human-factors-policy) |
-| Cross-cutting / Other | 324 | 2026-12-23 | [View papers](#category-cross-cutting-other) |
+| Cross-cutting / Other | 327 | 2026-12-24 | [View papers](#category-cross-cutting-other) |
 
 ---
 
@@ -47,11 +47,11 @@ Each paper has one primary topic and may carry several method or resource tags. 
 |:--|--:|:--|
 | Dataset | 106 | [Open filter](https://alaliqing.github.io/AlphaAD/?tag=Dataset) |
 | Benchmark | 103 | [Open filter](https://alaliqing.github.io/AlphaAD/?tag=Benchmark) |
-| Simulation | 210 | [Open filter](https://alaliqing.github.io/AlphaAD/?tag=Simulation) |
-| Synthetic Data | 24 | [Open filter](https://alaliqing.github.io/AlphaAD/?tag=Synthetic+Data) |
-| Cooperative / V2X | 116 | [Open filter](https://alaliqing.github.io/AlphaAD/?tag=Cooperative+%2F+V2X) |
-| VLA | 101 | [Open filter](https://alaliqing.github.io/AlphaAD/?tag=VLA) |
-| World Model | 133 | [Open filter](https://alaliqing.github.io/AlphaAD/?tag=World+Model) |
+| Simulation | 211 | [Open filter](https://alaliqing.github.io/AlphaAD/?tag=Simulation) |
+| Synthetic Data | 23 | [Open filter](https://alaliqing.github.io/AlphaAD/?tag=Synthetic+Data) |
+| Cooperative / V2X | 115 | [Open filter](https://alaliqing.github.io/AlphaAD/?tag=Cooperative+%2F+V2X) |
+| VLA | 103 | [Open filter](https://alaliqing.github.io/AlphaAD/?tag=VLA) |
+| World Model | 135 | [Open filter](https://alaliqing.github.io/AlphaAD/?tag=World+Model) |
 | Reinforcement Learning | 140 | [Open filter](https://alaliqing.github.io/AlphaAD/?tag=Reinforcement+Learning) |
 | Imitation Learning | 31 | [Open filter](https://alaliqing.github.io/AlphaAD/?tag=Imitation+Learning) |
 | Hardware / Real-Time | 94 | [Open filter](https://alaliqing.github.io/AlphaAD/?tag=Hardware+%2F+Real-Time) |
@@ -149,7 +149,7 @@ Each paper has one primary topic and may carry several method or resource tags. 
 
 <a id="paper-2612-28607"></a>
 
-### Objectness-Guided Adaptive Patch Tokenization for Efficient 3D Object Detection and Tracking ![New](https://img.shields.io/badge/New-red)
+### Objectness-Guided Adaptive Patch Tokenization for Efficient 3D Object Detection and Tracking ![Recent](https://img.shields.io/badge/Recent-orange)
 
 **Authors:** Theo Zimmermann, Markus Käppeler, Abhinav Valada<br>
 **Published:** 2026-12-17<br>
@@ -160,7 +160,7 @@ Each paper has one primary topic and may carry several method or resource tags. 
 
 <a id="paper-2612-28461"></a>
 
-### GMWorld: Geometry-Aware Multimodal Generation for Autonomous Driving ![New](https://img.shields.io/badge/New-red)
+### GMWorld: Geometry-Aware Multimodal Generation for Autonomous Driving ![Recent](https://img.shields.io/badge/Recent-orange)
 
 **Authors:** Jinlong Wang, Yuang Jia, Junhong Lin, Linhui Wang, Siyuan Lu, et al.<br>
 **Published:** 2026-12-17<br>
@@ -568,7 +568,7 @@ Each paper has one primary topic and may carry several method or resource tags. 
 
 <a id="paper-2611-32042"></a>
 
-### Instant LiDAR: Feed-Forward Gaussian Reconstruction for LiDAR Simulation ![Recent](https://img.shields.io/badge/Recent-orange)
+### Instant LiDAR: Feed-Forward Gaussian Reconstruction for LiDAR Simulation ![Fresh](https://img.shields.io/badge/Fresh-yellow)
 
 **Authors:** Xin Kang, Jiahui Huang, Jiawei Ren, Sipeng Zhang, Yu Chen, et al.<br>
 **Published:** 2026-11-24<br>
@@ -2444,7 +2444,40 @@ Each paper has one primary topic and may carry several method or resource tags. 
 
 <a id="category-prediction-world-models"></a>
 
-## Prediction & World Models · 107 papers
+## Prediction & World Models · 110 papers
+
+<a id="paper-2612-40879"></a>
+
+### Applications of world models in autonomous driving ![New](https://img.shields.io/badge/New-red)
+
+**Authors:** Zhengxian Chen, Pengyi Xiao, Boqi Li, Jiwei Yang, Lechen Hu, et al.<br>
+**Published:** 2026-12-24<br>
+**Research tags:** World Model<br>
+**Links:** [arXiv abstract](https://arxiv.org/abs/2612.40879) | [PDF](https://arxiv.org/pdf/2612.40879.pdf) | [↑ BackToTop](#browse-by-topic)
+
+**Abstract:** World models for autonomous driving predict how traffic scenes evolve and are increasingly used for data generation, representation learning, simulation and planning. The requirements for these...
+
+<a id="paper-2612-40652"></a>
+
+### Inferring counterfactual traffic worlds under heterogeneous driving styles: A diverse interactive world model ![New](https://img.shields.io/badge/New-red)
+
+**Authors:** Jipu Li, Shan Tian, Marco Diana, Ye Li, Helai Huang, et al.<br>
+**Published:** 2026-12-24<br>
+**Research tags:** World Model<br>
+**Links:** [arXiv abstract](https://arxiv.org/abs/2612.40652) | [PDF](https://arxiv.org/pdf/2612.40652.pdf) | [↑ BackToTop](#browse-by-topic)
+
+**Abstract:** World models enable closed-loop safety testing for autonomous driving, yet many video-oriented approaches do not explicitly model endogenous multi-agent interactions and persistent driving style...
+
+<a id="paper-2612-40198"></a>
+
+### Everett: Exact and Efficient State Restoration for Autoregressive World Models ![New](https://img.shields.io/badge/New-red)
+
+**Authors:** Jinyuan Zhang, Shan Yu, Xiukun Huang, Wei Liu, Yang Wang, et al.<br>
+**Published:** 2026-12-23<br>
+**Research tags:** Simulation · World Model<br>
+**Links:** [arXiv abstract](https://arxiv.org/abs/2612.40198) | [PDF](https://arxiv.org/pdf/2612.40198.pdf) | [↑ BackToTop](#browse-by-topic)
+
+**Abstract:** Generative video models are rapidly evolving towards world models that serve as learned simulators for self-driving, robotics, and gameplay. Unlike linear video streaming, these workloads execute...
 
 <a id="paper-2612-34715"></a>
 
@@ -2459,7 +2492,7 @@ Each paper has one primary topic and may carry several method or resource tags. 
 
 <a id="paper-2612-28983"></a>
 
-### Pelican-Sim 2.0: A Unified World Model Simulator for Open-World Embodied Interaction ![New](https://img.shields.io/badge/New-red)
+### Pelican-Sim 2.0: A Unified World Model Simulator for Open-World Embodied Interaction ![Recent](https://img.shields.io/badge/Recent-orange)
 
 **Authors:** Shilong Zou, Qinghua Xing, Guoze Sun, Shilin Zhang, Zeyuan Ding, et al.<br>
 **Published:** 2026-12-17<br>
@@ -2600,7 +2633,7 @@ Each paper has one primary topic and may carry several method or resource tags. 
 
 <a id="paper-2611-33693"></a>
 
-### GeoTex: Geometry-as-Texture Encoding and History-Grounded 4D Occupancy Forecasting ![Recent](https://img.shields.io/badge/Recent-orange)
+### GeoTex: Geometry-as-Texture Encoding and History-Grounded 4D Occupancy Forecasting ![Fresh](https://img.shields.io/badge/Fresh-yellow)
 
 **Authors:** Shijun Guo, Yaming Yang, Haoran Xu, Wei Zhao, Ziyu Guan, et al.<br>
 **Published:** 2026-11-24<br>
@@ -2611,7 +2644,7 @@ Each paper has one primary topic and may carry several method or resource tags. 
 
 <a id="paper-2611-32745"></a>
 
-### MemAnchorWorld: A Sparse World Model with Horizon-Conditioned Memory Retrieval for Autonomous Driving ![Recent](https://img.shields.io/badge/Recent-orange)
+### MemAnchorWorld: A Sparse World Model with Horizon-Conditioned Memory Retrieval for Autonomous Driving ![Fresh](https://img.shields.io/badge/Fresh-yellow)
 
 **Authors:** Xinyang Jia, Yuqi Zhang, Jiakai Wang, Yahu Yang, Guandong Pan, et al.<br>
 **Published:** 2026-11-24<br>
@@ -3200,7 +3233,7 @@ Each paper has one primary topic and may carry several method or resource tags. 
 **Research tags:** Benchmark<br>
 **Links:** [arXiv abstract](https://arxiv.org/abs/2609.01899) | [PDF](https://arxiv.org/pdf/2609.01899.pdf) | [↑ BackToTop](#browse-by-topic)
 
-**Abstract:** Multi-camera systems are increasingly practical for robotics, AR/VR, and autonomous driving because complementary views reduce depth ambiguity and preserve visibility under occlusion. Existing...
+**Abstract:** Multi-camera rigs are ubiquitous in robotics, AR/VR, and autonomous driving because multiple viewpoints resolve depth ambiguity and mitigate occlusion. Existing point-tracking benchmarks, however,...
 
 <a id="paper-2609-00242"></a>
 
@@ -3600,7 +3633,7 @@ Each paper has one primary topic and may carry several method or resource tags. 
 
 <a id="category-planning-decision-making"></a>
 
-## Planning & Decision-Making · 86 papers
+## Planning & Decision-Making · 84 papers
 
 <a id="paper-2612-37891"></a>
 
@@ -4088,7 +4121,7 @@ Each paper has one primary topic and may carry several method or resource tags. 
 
 <a id="paper-2609-31137"></a>
 
-### INTERACT: Interactive Planning for Autonomous Driving via Anchor-Conditioned Prediction and Trust-Region Refinement ![Fresh](https://img.shields.io/badge/Fresh-yellow)
+### INTERACT: Interactive Planning for Autonomous Driving via Anchor-Conditioned Prediction and Trust-Region Refinement
 
 **Authors:** Aron Distelzweig, Andreas Look, Faris Janjoš, Steffen Hagedorn, Luigi Palmieri, et al.<br>
 **Published:** 2026-09-25<br>
@@ -4098,7 +4131,7 @@ Each paper has one primary topic and may carry several method or resource tags. 
 
 <a id="paper-2609-31885"></a>
 
-### Differentiable Dynamics for Autonomous Micro-Mobility Navigation ![Fresh](https://img.shields.io/badge/Fresh-yellow)
+### Differentiable Dynamics for Autonomous Micro-Mobility Navigation
 
 **Authors:** Grace Cai, Joey Lee, Nithin Parepally, Laura Zheng, Ming C. Lin<br>
 **Published:** 2026-09-25<br>
@@ -4489,31 +4522,11 @@ Each paper has one primary topic and may carry several method or resource tags. 
 
 **Abstract:** Deep learning methods have vastly expanded the capabilities of motion planning in robotics applications, as learning priors from large-scale data has been shown to be essential in capturing the...
 
-<a id="paper-2606-29566"></a>
-
-### Analyzing Uncertainty in the Spatial Representation of the Kinematic Bicycle Model
-
-**Authors:** Shafayat Abrar, M. Zaeem Baig, Shahir Ul Islam Anzal, Abdul Basit Memon<br>
-**Published:** 2026-06-28<br>
-**Links:** [arXiv abstract](https://arxiv.org/abs/2606.29566) | [PDF](https://arxiv.org/pdf/2606.29566.pdf) | [↑ BackToTop](#browse-by-topic)
-
-**Abstract:** Locating a vehicle and determining its orientation in an uncertain environment is a critical challenge in autonomous vehicle navigation and path planning. To address these challenges, a vehicle...
-
-<a id="paper-2606-30694"></a>
-
-### DSIP: A Dynamic Coordination Planner for Signal-Free Intersections using Diffusion-Model-Based Multi-Agent Motion Planning
-
-**Authors:** Qian Hu, Haoyang Peng, Songan Zhang, Ming Yang, Hongtei Eric Tseng<br>
-**Published:** 2026-06-28<br>
-**Links:** [arXiv abstract](https://arxiv.org/abs/2606.30694) | [PDF](https://arxiv.org/pdf/2606.30694.pdf) | [↑ BackToTop](#browse-by-topic)
-
-**Abstract:** Traffic signal control at urban intersections inherently introduces stop-and-go behavior, resulting in increased delays and reduced traffic efficiency, especially under high traffic demand. With the...
-
 ---
 
 <a id="category-control-vehicle-dynamics"></a>
 
-## Control & Vehicle Dynamics · 60 papers
+## Control & Vehicle Dynamics · 59 papers
 
 <a id="paper-2612-31697"></a>
 
@@ -4527,7 +4540,7 @@ Each paper has one primary topic and may carry several method or resource tags. 
 
 <a id="paper-2612-28116"></a>
 
-### Transport-Aware Digital-Model based Distributed Control Approach for Job Shops with Autonomous Vehicles ![New](https://img.shields.io/badge/New-red)
+### Transport-Aware Digital-Model based Distributed Control Approach for Job Shops with Autonomous Vehicles ![Recent](https://img.shields.io/badge/Recent-orange)
 
 **Authors:** Sabino Francesco Roselli, Andrea Somma, Alberto Petrillo, Stefania Santini, Teresa Murino<br>
 **Published:** 2026-12-17<br>
@@ -4608,7 +4621,7 @@ Each paper has one primary topic and may carry several method or resource tags. 
 
 <a id="paper-2611-33040"></a>
 
-### At the Limit: Autonomous Vehicle Drifting under Generative Policies ![Recent](https://img.shields.io/badge/Recent-orange)
+### At the Limit: Autonomous Vehicle Drifting under Generative Policies ![Fresh](https://img.shields.io/badge/Fresh-yellow)
 
 **Authors:** Jie He, Meixun Qu, Cheng Hu, Lei Xie, Ezio Bartocci, et al.<br>
 **Published:** 2026-11-24<br>
@@ -5130,16 +5143,6 @@ Each paper has one primary topic and may carry several method or resource tags. 
 
 **Abstract:** As autonomous vehicles (AVs) operate in increasingly dynamic traffic conditions, lateral control must be performed while longitudinal speed and acceleration vary. Yet many existing lateral...
 
-<a id="paper-2606-29684"></a>
-
-### Evolutionary Hyperparameter Optimization to Find Lightweight CNN Models for Autonomous Steering
-
-**Authors:** Devson Butani, Ryan Kaddis, Chan-Jin Chung<br>
-**Published:** 2026-06-28<br>
-**Links:** [arXiv abstract](https://arxiv.org/abs/2606.29684) | [PDF](https://arxiv.org/pdf/2606.29684.pdf) | [↑ BackToTop](#browse-by-topic)
-
-**Abstract:** This research investigates the optimization of Convolutional and Dense Neural Networks (CNNs and DNNs) for autonomous steering using the (N+M) Evolution Strategy (ES) with the 1/5th success rule. The...
-
 ---
 
 <a id="category-mapping-localization"></a>
@@ -5159,7 +5162,7 @@ Each paper has one primary topic and may carry several method or resource tags. 
 
 <a id="paper-2612-29948"></a>
 
-### HeLi-Loc: Heterogeneous LiDAR Global Localization for Autonomous Driving Systems ![New](https://img.shields.io/badge/New-red)
+### HeLi-Loc: Heterogeneous LiDAR Global Localization for Autonomous Driving Systems ![Recent](https://img.shields.io/badge/Recent-orange)
 
 **Authors:** Ziyue Wang, Chenghao Shi, Junpeng Xu, Ke Gui, Shuaifeng Jiao, et al.<br>
 **Published:** 2026-12-17<br>
@@ -5563,7 +5566,29 @@ Each paper has one primary topic and may carry several method or resource tags. 
 
 <a id="category-end-to-end-vla"></a>
 
-## End-to-End & VLA · 185 papers
+## End-to-End & VLA · 187 papers
+
+<a id="paper-2612-40796"></a>
+
+### ORIGIN-0: Embracing Action-Centric Physical AI Pretraining ![New](https://img.shields.io/badge/New-red)
+
+**Authors:** Zikang Zhou, Chantong Wang, Hongxin Chen, Liang Zhong, Yangxin Wu, et al.<br>
+**Published:** 2026-12-24<br>
+**Research tags:** VLA · World Model<br>
+**Links:** [arXiv abstract](https://arxiv.org/abs/2612.40796) | [PDF](https://arxiv.org/pdf/2612.40796.pdf) | [↑ BackToTop](#browse-by-topic)
+
+**Abstract:** While multimodal large language models (MLLMs) have unlocked scaling in the digital world, the path toward physical intelligence remains fragmented across vision-language-action models, world-action...
+
+<a id="paper-2612-40282"></a>
+
+### Polarity-Aware Interactive Routing for VLA-Based Autonomous Driving ![New](https://img.shields.io/badge/New-red)
+
+**Authors:** Xin Li, Changmook Kang<br>
+**Published:** 2026-12-23<br>
+**Research tags:** VLA<br>
+**Links:** [arXiv abstract](https://arxiv.org/abs/2612.40282) | [PDF](https://arxiv.org/pdf/2612.40282.pdf) | [↑ BackToTop](#browse-by-topic)
+
+**Abstract:** Vision-Language-Action (VLA) models provide a unified framework for autonomous driving, yet existing approaches often rely on implicit attention to fuse latent world states with ego-motion...
 
 <a id="paper-2612-38559"></a>
 
@@ -5654,7 +5679,7 @@ Each paper has one primary topic and may carry several method or resource tags. 
 
 <a id="paper-2612-29704"></a>
 
-### SkipDreaming: Renderless Closed-Loop Training for End-to-End Driving ![New](https://img.shields.io/badge/New-red)
+### SkipDreaming: Renderless Closed-Loop Training for End-to-End Driving ![Recent](https://img.shields.io/badge/Recent-orange)
 
 **Authors:** Edoardo Palladin, Parker Ewen, Dmitriy Rivkin, Behdad Chalaki, Mario Bijelic, et al.<br>
 **Published:** 2026-12-17<br>
@@ -5665,7 +5690,7 @@ Each paper has one primary topic and may carry several method or resource tags. 
 
 <a id="paper-2612-29249"></a>
 
-### Closed-Loop Post-Training of Flow-Matching Policies for Autonomous Driving ![New](https://img.shields.io/badge/New-red)
+### Closed-Loop Post-Training of Flow-Matching Policies for Autonomous Driving ![Recent](https://img.shields.io/badge/Recent-orange)
 
 **Authors:** Yuxiao Chen, Maximilian Igl, Peter Karkus, Alexander Naumann, Jef Packer, et al.<br>
 **Published:** 2026-12-17<br>
@@ -5676,7 +5701,7 @@ Each paper has one primary topic and may carry several method or resource tags. 
 
 <a id="paper-2612-28074"></a>
 
-### UniPLM: Unified Physical Language Model for Autonomous Driving ![New](https://img.shields.io/badge/New-red)
+### UniPLM: Unified Physical Language Model for Autonomous Driving ![Recent](https://img.shields.io/badge/Recent-orange)
 
 **Authors:** Weixuan Qiao, Zichao Dong, Xiaolu Liu, Xin Zhan, Junbo Chen, et al.<br>
 **Published:** 2026-12-17<br>
@@ -5990,7 +6015,7 @@ Each paper has one primary topic and may carry several method or resource tags. 
 
 <a id="paper-2611-32510"></a>
 
-### GeoVLDrive: Geometry-Grounded Vision-Language Reasoning for Autonomous Driving ![Recent](https://img.shields.io/badge/Recent-orange)
+### GeoVLDrive: Geometry-Grounded Vision-Language Reasoning for Autonomous Driving ![Fresh](https://img.shields.io/badge/Fresh-yellow)
 
 **Authors:** JiaHui Huang, Songyan Zhang, Hanbing Li, Hanchao Leng, Kuiyuan Yang, et al.<br>
 **Published:** 2026-11-24<br>
@@ -6001,7 +6026,7 @@ Each paper has one primary topic and may carry several method or resource tags. 
 
 <a id="paper-2611-32483"></a>
 
-### CodeWAM: A Code World Action Model for End-to-End Autonomous Driving ![Recent](https://img.shields.io/badge/Recent-orange)
+### CodeWAM: A Code World Action Model for End-to-End Autonomous Driving ![Fresh](https://img.shields.io/badge/Fresh-yellow)
 
 **Authors:** Zhisheng Chen, Jinpeng Wang, Beicheng Lou, Zhengwei Xie, Hao Wu, et al.<br>
 **Published:** 2026-11-24<br>
@@ -6012,7 +6037,7 @@ Each paper has one primary topic and may carry several method or resource tags. 
 
 <a id="paper-2611-32216"></a>
 
-### NativeDrive: Native Multimodal Foundations for Autonomous Driving ![Recent](https://img.shields.io/badge/Recent-orange)
+### NativeDrive: Native Multimodal Foundations for Autonomous Driving ![Fresh](https://img.shields.io/badge/Fresh-yellow)
 
 **Authors:** Zehua Fan, Qi Jiang, Wei Li, Kai Tang, Yue Jiang, et al.<br>
 **Published:** 2026-11-24<br>
@@ -6770,7 +6795,7 @@ Each paper has one primary topic and may carry several method or resource tags. 
 
 <a id="paper-2609-32157"></a>
 
-### CausalDriveBench: Evaluating Causal Reasoning in Vision-Language-Action Models for Autonomous Driving ![Fresh](https://img.shields.io/badge/Fresh-yellow)
+### CausalDriveBench: Evaluating Causal Reasoning in Vision-Language-Action Models for Autonomous Driving
 
 **Authors:** Narendiran Chembu, Navvrat Rao, Shreedhar Shreeshail Kodate, Gayatri Srujana Banda, Arko Sarkar, et al.<br>
 **Published:** 2026-09-25<br>
@@ -7555,7 +7580,7 @@ Each paper has one primary topic and may carry several method or resource tags. 
 
 <a id="category-safety-security-verification"></a>
 
-## Safety, Security & Verification · 203 papers
+## Safety, Security & Verification · 202 papers
 
 <a id="paper-2612-38838"></a>
 
@@ -7655,7 +7680,7 @@ Each paper has one primary topic and may carry several method or resource tags. 
 
 <a id="paper-2612-29683"></a>
 
-### When Signs Give the Orders: A Security Analysis of Tool Hijacking by Indirect Prompt Injection in Agentic Autonomous Driving ![New](https://img.shields.io/badge/New-red)
+### When Signs Give the Orders: A Security Analysis of Tool Hijacking by Indirect Prompt Injection in Agentic Autonomous Driving ![Recent](https://img.shields.io/badge/Recent-orange)
 
 **Authors:** Fozle Rabbi Shafi, Mahdieh Safarzadehvahed, M. Anwar Hossain, Mohammad Zulkernine<br>
 **Published:** 2026-12-17<br>
@@ -7666,7 +7691,7 @@ Each paper has one primary topic and may carry several method or resource tags. 
 
 <a id="paper-2612-28405"></a>
 
-### Counterfactual Value-Guided Adversarial Training in Self-Play for Robust Autonomous Driving ![New](https://img.shields.io/badge/New-red)
+### Counterfactual Value-Guided Adversarial Training in Self-Play for Robust Autonomous Driving ![Recent](https://img.shields.io/badge/Recent-orange)
 
 **Authors:** Daniel Jost, Luca Paparusso, Jörg Wagner, Anna Rothenhäusler, Raghu Rajan, et al.<br>
 **Published:** 2026-12-17<br>
@@ -7677,7 +7702,7 @@ Each paper has one primary topic and may carry several method or resource tags. 
 
 <a id="paper-2612-28951"></a>
 
-### An approach to use safety assessment results at vehicle level to determine the safety impact at traffic level ![New](https://img.shields.io/badge/New-red)
+### An approach to use safety assessment results at vehicle level to determine the safety impact at traffic level ![Recent](https://img.shields.io/badge/Recent-orange)
 
 **Authors:** Olaf Op den Camp, Kingsley Adjenughwure<br>
 **Published:** 2026-12-17<br>
@@ -7929,7 +7954,7 @@ Each paper has one primary topic and may carry several method or resource tags. 
 
 <a id="paper-2611-33439"></a>
 
-### OnCue: Generating Safety-Critical Driving Scenarios under Occlusion with Temporal Control ![Recent](https://img.shields.io/badge/Recent-orange)
+### OnCue: Generating Safety-Critical Driving Scenarios under Occlusion with Temporal Control ![Fresh](https://img.shields.io/badge/Fresh-yellow)
 
 **Authors:** Kailang Ma, Li Song, Weining Ren, Zirui Li, Xianjie Dai, et al.<br>
 **Published:** 2026-11-24<br>
@@ -7939,7 +7964,7 @@ Each paper has one primary topic and may carry several method or resource tags. 
 
 <a id="paper-2611-32960"></a>
 
-### From Safety-Driven Redundancy to Value-Driven Architecture: An ODD-Based Rationalization Framework for Level 4 Autonomous Vehicles ![Recent](https://img.shields.io/badge/Recent-orange)
+### From Safety-Driven Redundancy to Value-Driven Architecture: An ODD-Based Rationalization Framework for Level 4 Autonomous Vehicles ![Fresh](https://img.shields.io/badge/Fresh-yellow)
 
 **Authors:** Tiago Simão Ferreira, Farzad Fallahi<br>
 **Published:** 2026-11-24<br>
@@ -7949,7 +7974,7 @@ Each paper has one primary topic and may carry several method or resource tags. 
 
 <a id="paper-2611-32386"></a>
 
-### Spoofing Wireless Sensing with Metasurface-based Physical Deepfakes ![Recent](https://img.shields.io/badge/Recent-orange)
+### Spoofing Wireless Sensing with Metasurface-based Physical Deepfakes ![Fresh](https://img.shields.io/badge/Fresh-yellow)
 
 **Authors:** Johannes Kortz, Vignesh Natarajkumar, Christof Paar, Paul Staat<br>
 **Published:** 2026-11-24<br>
@@ -8473,7 +8498,7 @@ Each paper has one primary topic and may carry several method or resource tags. 
 
 <a id="paper-2609-31110"></a>
 
-### AuthGuard-R: Safety-Compliant Mission Hijacking and Dual-Gate Defense for LLM-Controlled Robots ![Fresh](https://img.shields.io/badge/Fresh-yellow)
+### AuthGuard-R: Safety-Compliant Mission Hijacking and Dual-Gate Defense for LLM-Controlled Robots
 
 **Authors:** Saidattu Chepuri, Vikas Srivastava<br>
 **Published:** 2026-09-25<br>
@@ -9673,21 +9698,11 @@ Each paper has one primary topic and may carry several method or resource tags. 
 
 **Abstract:** Traffic sign classification is a crucial task for autonomous vehicles, and numerous attacks against it have been identified. A majority of physical adversarial attacks involve attaching patches to...
 
-<a id="paper-2606-29390"></a>
-
-### Toward Comprehensive Risk Assessments and Assurance of AI-Based Systems
-
-**Authors:** Heidy Khlaaf<br>
-**Published:** 2026-06-28<br>
-**Links:** [arXiv abstract](https://arxiv.org/abs/2606.29390) | [PDF](https://arxiv.org/pdf/2606.29390.pdf) | [↑ BackToTop](#browse-by-topic)
-
-**Abstract:** Novel safety, socio-economic, and ethical harms arising from the deployment of AI-based systems have led to a breadth of work seeking to map, measure, and mitigate against newly found risks. These...
-
 ---
 
 <a id="category-systems-deployment-connectivity"></a>
 
-## Systems, Deployment & Connectivity · 154 papers
+## Systems, Deployment & Connectivity · 152 papers
 
 <a id="paper-2612-37560"></a>
 
@@ -9950,7 +9965,7 @@ Each paper has one primary topic and may carry several method or resource tags. 
 
 <a id="paper-2611-33765"></a>
 
-### EMMA: Efficient and Effective Cooperative Multi-Modal Analytics over Embodied AI Data ![Recent](https://img.shields.io/badge/Recent-orange)
+### EMMA: Efficient and Effective Cooperative Multi-Modal Analytics over Embodied AI Data ![Fresh](https://img.shields.io/badge/Fresh-yellow)
 
 **Authors:** Jiangneng Li, Jie Wang, Ziqi Yin, Zheng Wang, Gao Cong<br>
 **Published:** 2026-11-24<br>
@@ -10979,17 +10994,6 @@ Each paper has one primary topic and may carry several method or resource tags. 
 
 **Abstract:** Reliable and low-latency communication is a fundamental requirement for smart city services and Industry 4.0 applications enabled by NR-V2X networks. However, limited Road-Side Unit (RSU) deployment...
 
-<a id="paper-2607-25989"></a>
-
-### Untangling Co-Drift: Proactive Multi-Intent Failure Prediction and Root-Cause Disambiguation for Self-Driving Networks
-
-**Authors:** Md. Kamrul Hossain, Walid Aljoby<br>
-**Published:** 2026-07-28<br>
-**Research tags:** Explainability<br>
-**Links:** [arXiv abstract](https://arxiv.org/abs/2607.25989) | [PDF](https://arxiv.org/pdf/2607.25989.pdf) | [↑ BackToTop](#browse-by-topic)
-
-**Abstract:** The vision of self-driving networks that monitor, reason, and act upon themselves with minimal human intervention relies on tightly coupled monitoring, analytics, and actuation functions. In this...
-
 <a id="paper-2607-24692"></a>
 
 ### Denial of Deadline: Network-Driven Accuracy Collapse in Distributed Inference Pipelines
@@ -11331,17 +11335,6 @@ Each paper has one primary topic and may carry several method or resource tags. 
 
 **Abstract:** Beyond traditional connectivity, 6G is envisioned to transform mobile networks into a distributed fabric that provides native integrated communication, computing, and intelligence services. AI-native...
 
-<a id="paper-2606-29677"></a>
-
-### Lateral String Stability for Vehicle Platoons
-
-**Authors:** Sixu Li, Swaroop Darbha, Yang Zhou<br>
-**Published:** 2026-06-28<br>
-**Research tags:** Cooperative / V2X<br>
-**Links:** [arXiv abstract](https://arxiv.org/abs/2606.29677) | [PDF](https://arxiv.org/pdf/2606.29677.pdf) | [↑ BackToTop](#browse-by-topic)
-
-**Abstract:** Connected and automated vehicle (CAV) platooning promises gains in energy efficiency and traffic throughput and, most critically, in safety. These safety benefits hinge on string stability, which...
-
 ---
 
 <a id="category-human-factors-policy"></a>
@@ -11361,7 +11354,7 @@ Each paper has one primary topic and may carry several method or resource tags. 
 
 <a id="paper-2612-29789"></a>
 
-### DiPA-WM: Diffusion Policy Adaptation with Continual World Modeling ![New](https://img.shields.io/badge/New-red)
+### DiPA-WM: Diffusion Policy Adaptation with Continual World Modeling ![Recent](https://img.shields.io/badge/Recent-orange)
 
 **Authors:** Imran Adham, Hang Wang, Boqi Zhao, Shatadal Mishra, Ahmadreza Moradipari, et al.<br>
 **Published:** 2026-12-17<br>
@@ -11372,7 +11365,7 @@ Each paper has one primary topic and may carry several method or resource tags. 
 
 <a id="paper-2612-28538"></a>
 
-### Uncertainty-Aware Deep Kernel Gaussian Process Estimation for Proximal Policy Optimisation Control in Mixed Autonomy Traffic Systems ![New](https://img.shields.io/badge/New-red)
+### Uncertainty-Aware Deep Kernel Gaussian Process Estimation for Proximal Policy Optimisation Control in Mixed Autonomy Traffic Systems ![Recent](https://img.shields.io/badge/Recent-orange)
 
 **Authors:** Esa Apriaskar, Xingyu Liu, Amornyos Horprasert, Lyudmila Mihaylova<br>
 **Published:** 2026-12-17<br>
@@ -11700,7 +11693,37 @@ Each paper has one primary topic and may carry several method or resource tags. 
 
 <a id="category-cross-cutting-other"></a>
 
-## Cross-cutting / Other · 324 papers
+## Cross-cutting / Other · 327 papers
+
+<a id="paper-2612-40874"></a>
+
+### How Can Existing Lab Instruments Become Self-Driving? A First Look at KVM-Based Computer-Use Agents ![New](https://img.shields.io/badge/New-red)
+
+**Authors:** Masatoshi Hanai, Ryo Ishikawa, Taichi Kusumi, Yuta Suzuki, Masaki Adachi, et al.<br>
+**Published:** 2026-12-24<br>
+**Links:** [arXiv abstract](https://arxiv.org/abs/2612.40874) | [PDF](https://arxiv.org/pdf/2612.40874.pdf) | [↑ BackToTop](#browse-by-topic)
+
+**Abstract:** Self-driving laboratories aim to accelerate scientific discovery by letting AI plan and run experiments in a closed loop, which requires every instrument to be controllable by software. Existing...
+
+<a id="paper-2612-40144"></a>
+
+### Mobility General Intelligence: A Conceptual Exploration ![New](https://img.shields.io/badge/New-red)
+
+**Authors:** Xingyi He, Zhijie Qiao, Xujie Song, Zhong Cao, Henry X. Liu<br>
+**Published:** 2026-12-23<br>
+**Links:** [arXiv abstract](https://arxiv.org/abs/2612.40144) | [PDF](https://arxiv.org/pdf/2612.40144.pdf) | [↑ BackToTop](#browse-by-topic)
+
+**Abstract:** Mobility AI, exemplified by autonomous vehicles and drones, has made substantial progress and is increasingly deployed in the physical world, while the prevailing approach remains to train each model...
+
+<a id="paper-2612-39811"></a>
+
+### Timeliness: A Metric Whose Time Has Come ![New](https://img.shields.io/badge/New-red)
+
+**Authors:** Sahan Liyanaarachchi, Sennur Ulukus<br>
+**Published:** 2026-12-23<br>
+**Links:** [arXiv abstract](https://arxiv.org/abs/2612.39811) | [PDF](https://arxiv.org/pdf/2612.39811.pdf) | [↑ BackToTop](#browse-by-topic)
+
+**Abstract:** With the evolution of modern communication technologies, there has been a paradigm shift in what is considered as the core requirements of the next generation of wireless communications. While early...
 
 <a id="paper-2612-39539"></a>
 
@@ -11849,7 +11872,7 @@ Each paper has one primary topic and may carry several method or resource tags. 
 
 <a id="paper-2612-29987"></a>
 
-### ARDrive: Adaptive Retrieval-Augmented Generation for Autonomous Driving ![New](https://img.shields.io/badge/New-red)
+### ARDrive: Adaptive Retrieval-Augmented Generation for Autonomous Driving ![Recent](https://img.shields.io/badge/Recent-orange)
 
 **Authors:** Xiaohan Zhang, Qihao Peng, Lun Luo, Wangping Xu, Mingxia Chen, et al.<br>
 **Published:** 2026-12-17<br>
@@ -11860,7 +11883,7 @@ Each paper has one primary topic and may carry several method or resource tags. 
 
 <a id="paper-2612-29621"></a>
 
-### MOSAIC: Mode-Aware Prototypical NeuroSymbolic AI for Concept Learning ![New](https://img.shields.io/badge/New-red)
+### MOSAIC: Mode-Aware Prototypical NeuroSymbolic AI for Concept Learning ![Recent](https://img.shields.io/badge/Recent-orange)
 
 **Authors:** Luca Andolfi, Lolézio Viora Marquet, Eleonora Giunchiglia<br>
 **Published:** 2026-12-17<br>
@@ -11870,7 +11893,7 @@ Each paper has one primary topic and may carry several method or resource tags. 
 
 <a id="paper-2612-29367"></a>
 
-### DangerWorld for Safer Policy: Learning Safety-critical World Models for Safer Autonomous Driving Policies ![New](https://img.shields.io/badge/New-red)
+### DangerWorld for Safer Policy: Learning Safety-critical World Models for Safer Autonomous Driving Policies ![Recent](https://img.shields.io/badge/Recent-orange)
 
 **Authors:** Shuhong Zheng, Sushant Veer, Thomas Tian, Han Qi, Yulong Cao, et al.<br>
 **Published:** 2026-12-17<br>
@@ -11881,7 +11904,7 @@ Each paper has one primary topic and may carry several method or resource tags. 
 
 <a id="paper-2612-28453"></a>
 
-### Probabilistic Estimation of Vehicle Speed for Autonomous Vehicles using Deep Kernel Learning ![New](https://img.shields.io/badge/New-red)
+### Probabilistic Estimation of Vehicle Speed for Autonomous Vehicles using Deep Kernel Learning ![Recent](https://img.shields.io/badge/Recent-orange)
 
 **Authors:** Esa Apriaskar, Xingyu Liu, Amornyos Horprasert, Lyudmila Mihaylova<br>
 **Published:** 2026-12-17<br>
@@ -12460,7 +12483,7 @@ Each paper has one primary topic and may carry several method or resource tags. 
 
 <a id="paper-2611-33654"></a>
 
-### Fine-Grained Ego-Vehicle Action Recognition from Driving Video ![Recent](https://img.shields.io/badge/Recent-orange)
+### Fine-Grained Ego-Vehicle Action Recognition from Driving Video ![Fresh](https://img.shields.io/badge/Fresh-yellow)
 
 **Authors:** Zhipeng Bao, Wenjie Zhao, Qianwen Li<br>
 **Published:** 2026-11-24<br>
@@ -12471,7 +12494,7 @@ Each paper has one primary topic and may carry several method or resource tags. 
 
 <a id="paper-2611-32964"></a>
 
-### Benchmarking Evidence Sufficiency in Vision-Language Models for Autonomous Driving ![Recent](https://img.shields.io/badge/Recent-orange)
+### Benchmarking Evidence Sufficiency in Vision-Language Models for Autonomous Driving ![Fresh](https://img.shields.io/badge/Fresh-yellow)
 
 **Authors:** Nhat Ha Nguyen, Sudipta Chowdhury, Lokesh Das<br>
 **Published:** 2026-11-24<br>
@@ -12482,7 +12505,7 @@ Each paper has one primary topic and may carry several method or resource tags. 
 
 <a id="paper-2611-32473"></a>
 
-### OmniPersist: Persistent Dynamic World Modeling via Coupled Panoramic Evolution ![Recent](https://img.shields.io/badge/Recent-orange)
+### OmniPersist: Persistent Dynamic World Modeling via Coupled Panoramic Evolution ![Fresh](https://img.shields.io/badge/Fresh-yellow)
 
 **Authors:** Zhilu Zhang, Xiaoyu Liu, Wenxi Liu, Shengfeng He<br>
 **Published:** 2026-11-24<br>
@@ -12493,7 +12516,7 @@ Each paper has one primary topic and may carry several method or resource tags. 
 
 <a id="paper-2611-32209"></a>
 
-### XMind: Thinking Twice via Cross-Memory Reasoning for LLM-Based Autonomous Driving ![Recent](https://img.shields.io/badge/Recent-orange)
+### XMind: Thinking Twice via Cross-Memory Reasoning for LLM-Based Autonomous Driving ![Fresh](https://img.shields.io/badge/Fresh-yellow)
 
 **Authors:** Zuyi Guo, Xianjie Dai, Lei Yang, Xiaocong Zhao, Jingguang Li, et al.<br>
 **Published:** 2026-11-24<br>
@@ -12503,7 +12526,7 @@ Each paper has one primary topic and may carry several method or resource tags. 
 
 <a id="paper-2611-33581"></a>
 
-### Evaluating Strategies for Multimodal Bidirectional Interactions between Pedestrians and AVs ![Recent](https://img.shields.io/badge/Recent-orange)
+### Evaluating Strategies for Multimodal Bidirectional Interactions between Pedestrians and AVs ![Fresh](https://img.shields.io/badge/Fresh-yellow)
 
 **Authors:** André Clérigo, Maximilian Schrapel, Pedro Rito, Susana Sargento, Alexey Vinel<br>
 **Published:** 2026-11-24<br>
@@ -12689,6 +12712,16 @@ Each paper has one primary topic and may carry several method or resource tags. 
 **Links:** [arXiv abstract](https://arxiv.org/abs/2611.20412) | [PDF](https://arxiv.org/pdf/2611.20412.pdf) | [↑ BackToTop](#browse-by-topic)
 
 **Abstract:** Camera recordings for autonomous driving contain faces and license plates that should be anonymized before labeling, sharing, or training. Dedicated detectors can miss small plates and faces behind...
+
+<a id="paper-2612-39849"></a>
+
+### Decision-Guided Adaptive Data Sampling for Autonomous Driving Model Training ![Fresh](https://img.shields.io/badge/Fresh-yellow)
+
+**Authors:** Masaki Nambata, Shota Yamazaki, Jo Nishiyama, Takuya Nanri<br>
+**Published:** 2026-11-13<br>
+**Links:** [arXiv abstract](https://arxiv.org/abs/2612.39849) | [PDF](https://arxiv.org/pdf/2612.39849.pdf) | [↑ BackToTop](#browse-by-topic)
+
+**Abstract:** Large-scale driving datasets are widely used to expose autonomous driving models to diverse scenes. However, real-world datasets often contains redundant scenes, creating biased distributions in...
 
 <a id="paper-2611-16727"></a>
 
@@ -13567,7 +13600,7 @@ Each paper has one primary topic and may carry several method or resource tags. 
 
 <a id="paper-2610-08825"></a>
 
-### Autonomous Driving Research Requires a Community-Driven Data Paradigm ![Fresh](https://img.shields.io/badge/Fresh-yellow)
+### Autonomous Driving Research Requires a Community-Driven Data Paradigm
 
 **Authors:** Jinsu Yoo, Zanming Huang, Katie Z Luo, Zheda Mai, Qiyuan Wu, et al.<br>
 **Published:** 2026-09-25<br>
@@ -13578,7 +13611,7 @@ Each paper has one primary topic and may carry several method or resource tags. 
 
 <a id="paper-2609-32175"></a>
 
-### OneFixer: High-Quality and Consistent One-Step Autoregressive 3DGS Refinement for Driving Scenes ![Fresh](https://img.shields.io/badge/Fresh-yellow)
+### OneFixer: High-Quality and Consistent One-Step Autoregressive 3DGS Refinement for Driving Scenes
 
 **Authors:** Boseong Jeon, Junhyeop Lee, Juhan Cha, Hayoung Kim<br>
 **Published:** 2026-09-25<br>
@@ -13588,7 +13621,7 @@ Each paper has one primary topic and may carry several method or resource tags. 
 
 <a id="paper-2609-31814"></a>
 
-### DriveHierarchy: A Benchmark for Diagnosing VLM Driving Capabilities from Open-Loop Understanding to Closed-Loop Execution ![Fresh](https://img.shields.io/badge/Fresh-yellow)
+### DriveHierarchy: A Benchmark for Diagnosing VLM Driving Capabilities from Open-Loop Understanding to Closed-Loop Execution
 
 **Authors:** Chengkai Xu, Jiaqi Liu, Yicheng Guo, Peng Hang, Jian Sun<br>
 **Published:** 2026-09-25<br>
@@ -13599,7 +13632,7 @@ Each paper has one primary topic and may carry several method or resource tags. 
 
 <a id="paper-2609-31356"></a>
 
-### Open Vocabulary Domain Unlearning ![Fresh](https://img.shields.io/badge/Fresh-yellow)
+### Open Vocabulary Domain Unlearning
 
 **Authors:** Sumanth Udupa, Mehrtash Harandi, Yadan Luo, Mahsa Baktashmotlagh<br>
 **Published:** 2026-09-25<br>
@@ -13609,7 +13642,7 @@ Each paper has one primary topic and may carry several method or resource tags. 
 
 <a id="paper-2609-30818"></a>
 
-### Evaluation Is All You Need for Multi-Modal Autonomous Driving ![Fresh](https://img.shields.io/badge/Fresh-yellow)
+### Evaluation Is All You Need for Multi-Modal Autonomous Driving
 
 **Authors:** Zeyu He, Shiqi Liu, Ke Chen, Yun Yan, Jinzi Wu, et al.<br>
 **Published:** 2026-09-25<br>
@@ -14509,6 +14542,17 @@ Each paper has one primary topic and may carry several method or resource tags. 
 
 **Abstract:** This paper presents the North Carolina Transitional Autonomous Vehicle Lane-Changing (NC-tALC) dataset and uses it to characterize mandatory lane-changing behavior of transitional automated vehicles...
 
+<a id="paper-2607-25989"></a>
+
+### Untangling Co-Drift: Proactive Multi-Intent Failure Prediction and Root-Cause Disambiguation for Self-Driving Networks
+
+**Authors:** Md. Kamrul Hossain, Walid Aljoby<br>
+**Published:** 2026-07-28<br>
+**Research tags:** Explainability<br>
+**Links:** [arXiv abstract](https://arxiv.org/abs/2607.25989) | [PDF](https://arxiv.org/pdf/2607.25989.pdf) | [↑ BackToTop](#browse-by-topic)
+
+**Abstract:** The vision of self-driving networks that monitor, reason, and act upon themselves with minimal human intervention relies on tightly coupled monitoring, analytics, and actuation functions. We attach...
+
 <a id="paper-2609-18955"></a>
 
 ### KDTwin: Task-Aware Knowledge Distillation for Lightweight Multi-Task Driving Scene Segmentation
@@ -15077,28 +15121,6 @@ Each paper has one primary topic and may carry several method or resource tags. 
 **Links:** [arXiv abstract](https://arxiv.org/abs/2606.30896) | [PDF](https://arxiv.org/pdf/2606.30896.pdf) | [↑ BackToTop](#browse-by-topic)
 
 **Abstract:** In the verification of in-vehicle cameras, simulation technology using virtual spaces has advanced, enabling pre-evaluation of false detections and missed detections in various scenarios. However,...
-
-<a id="paper-2606-29374"></a>
-
-### L2D2-GS: Learning to Densify for Feedforward Dynamic Gaussian Scene Reconstruction
-
-**Authors:** Zetian Song, Chenming Wu, Junnan Liu, Chitian Sun, Liangliang He, et al.<br>
-**Published:** 2026-06-28<br>
-**Research tags:** World Model<br>
-**Links:** [arXiv abstract](https://arxiv.org/abs/2606.29374) | [PDF](https://arxiv.org/pdf/2606.29374.pdf) | [↑ BackToTop](#browse-by-topic)
-
-**Abstract:** High-fidelity reconstruction of dynamic urban environments is a cornerstone of autonomous driving simulation and large-scale world modeling. While 3D Gaussian Splatting (3DGS) has established a new...
-
-<a id="paper-2606-29286"></a>
-
-### ASTAD: Asymmetric Style Transfer for Synthetic-to-Real Adaptation in Autonomous Driving
-
-**Authors:** Dingyi Yao, Xinqi Zhang, Lihui Peng, Jianming Hu, Danya Yao, et al.<br>
-**Published:** 2026-06-28<br>
-**Research tags:** Synthetic Data · World Model<br>
-**Links:** [arXiv abstract](https://arxiv.org/abs/2606.29286) | [PDF](https://arxiv.org/pdf/2606.29286.pdf) | [↑ BackToTop](#browse-by-topic)
-
-**Abstract:** Synthetic data mitigates the data scarcity problem in autonomous driving perception. However, the synthetic-to-real gap leads to performance degradation, hindering real-world model generalization....
 
 ---
 
